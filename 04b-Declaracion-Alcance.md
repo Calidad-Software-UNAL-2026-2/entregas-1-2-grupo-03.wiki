@@ -1,24 +1,53 @@
 # Paso 4.1-4.2 — Declaración de Alcance, EDT y Entregables
 
+> El alcance se declara desde la consultora que responde a la licitación de RenewPower: es el alcance del proyecto de seis meses que se propone ejecutar.
+
 ## 1. Objetivos del proyecto
 
 | Objetivo | Descripción |
 | -------- | ----------- |
-|          |             |
+| OG — General | Entregar a RenewPower, en seis meses y en cuatro incrementos liberados a producción, una plataforma web que permita evaluar, financiar, comprar y hacer seguimiento a sistemas de energía solar (§3), cumpliendo los RNF pactados. |
+| OE-1 — Comparar | Poner en producción el comparador de paneles y sistemas con filtros por precio, eficiencia y características técnicas, y las recomendaciones según el perfil energético (§3, §4; N-01). |
+| OE-2 — Comprar e instalar | Habilitar la compra con pago integrado y la coordinación de la instalación entre el inversor y el instalador (§3, §4; N-04, N-05). |
+| OE-3 — Hacer seguimiento | Mostrar el rendimiento de cada instalación con datos de no más de 15 minutos y alertar del bajo rendimiento en 15 minutos o menos (§3, Paso 1; N-02). |
+| OE-4 — Financiar y asesorar | Ofrecer opciones de financiamiento de entidades aliadas, simulación de cuotas y asesoría personalizada (§3; N-03). |
+| OE-5 — Operar y medir la adopción | Entregar al administrador las herramientas para gestionar ofertas, dar soporte y seguir las metas de 500 usuarios activos y satisfacción > 80 % (§3, §4; N-06, N-07). |
+| OE-6 — Calidad pactada | Cumplir en cada liberación los umbrales de los RNF: respuesta < 2 s, disponibilidad 99,5 %, WCAG 2.1 AA, TLS y auditoría trimestral, SUS > 70, fallas < 1 % (§5, §6; RNF-01 a RNF-12). |
 
 ## 2. Restricciones del proyecto
 
 | Tipo | Restricción |
 | ---- | ----------- |
-|      |             |
+| Tiempo | Duración de seis meses (§3), con la primera liberación a producción antes del final del segundo mes para que la captación de usuarios empiece pronto. |
+| Tecnológica | React en el frontend, Node.js en el backend y base de datos NoSQL (§3). |
+| Gestión | Enfoque ágil con entregas incrementales (§3); equipo fijo de cinco integrantes. |
+| Calidad | Los umbrales del enunciado son compromisos contractuales: < 2 s en acciones críticas, 99,5 % de disponibilidad, WCAG, TLS con auditorías trimestrales (dos dentro del proyecto), SUS > 70 y < 1 % de fallas mensuales (§5, §6). |
+| Integración | Primera versión limitada a dos fabricantes de inversores con API pública documentada; los demás, por carga de archivo (RI-02, decisión del equipo). |
+| Legal | Operación en Colombia: datos personales según la Ley 1581 de 2012 (RNF-12) y datos de pago tokenizados por la pasarela (RNF-11). Supuesto de localización en [02b](02b-Actores). |
+| Dependencia del cliente | RenewPower contrata la nube, la pasarela de pagos, los servicios de irradiancia y notificaciones y el auditor de seguridad, y firma los acuerdos con fabricantes, entidades financieras e instaladores. La consultora le recomienda proveedores y los integra, pero no los adquiere (decisión del equipo; ver la exclusión de 6.1.1 en [03a](03a-Mapa-Procesos-Caracterizacion)). Un retraso en esos acuerdos mueve el incremento que los usa. |
 
 ## 3. Qué entra en el alcance
 
--
+- Los nueve módulos del registro de requisitos (MOD-00 a MOD-08), con sus 41 RF y 12 RNF, repartidos en cuatro incrementos (sección 5 y [04c](04c-Modelo-Ciclo-Vida)).
+- La extensión del Paso 1: alertas de bajo rendimiento y solicitud de mantenimiento al instalador (MOD-07).
+- Las cinco integraciones de [02e](02e-Requisitos-Interfaz): pasarela de pagos, APIs de dos fabricantes de inversores y medidores, notificaciones, irradiancia y entidades financieras.
+- Infraestructura en la nube con entornos de desarrollo, pruebas y producción, y liberación a producción de cada incremento después de su aceptación.
+- Operación técnica (monitoreo, disponibilidad, soporte de segundo nivel) y corrección de errores en producción desde la primera liberación hasta el cierre del proyecto, con los plazos de RNF-09.
+- Dos auditorías de seguridad (una por trimestre del proyecto) y las pruebas SUS al cierre de cada incremento.
+- Manual del administrador, guía del instalador, ayuda en línea para inversores y capacitación del personal de RenewPower.
+- La gestión del proyecto: PMP, contrato, seguimiento por incremento, riesgos, calidad y cierre.
 
 ## 4. Qué NO entra en el alcance
 
--
+- **Energía eólica.** El contexto la menciona (§2), pero la descripción se centra en paneles solares (§3) y ningún requisito la cubre.
+- **Venta, transporte e instalación física de equipos.** La plataforma intermedia; la instalación la ejecuta el instalador.
+- **Aprobación y desembolso de créditos.** Ocurren en la entidad financiera, fuera de la plataforma ([02b](02b-Actores)).
+- **Cuentas propias para proveedores de tecnología.** El administrador carga sus ofertas ([02b](02b-Actores)).
+- **Inicio de sesión con proveedores externos de identidad y aplicaciones móviles nativas.** La primera versión es web y adaptable a móviles.
+- **Fabricantes de inversores adicionales** a los dos de la primera versión.
+- **Operación y mantenimiento después del cierre.** La operación es de RenewPower; un eventual soporte posterior se pactaría aparte (Paso 8).
+- **Campañas de mercadeo para captar usuarios.** La meta de 500 usuarios activos es del negocio del cliente; el proyecto entrega la plataforma y la medición de esa meta (RF-33), no la captación.
+- **Contratación de los servicios externos** (ver la restricción de dependencia del cliente).
 
 > Los criterios de aceptación y las exclusiones no se redactan como
 > secciones separadas: quedan cubiertos implícitamente por los
@@ -26,11 +55,21 @@
 
 ## 5. EDT / WBS
 
-_Herramienta libre (diagrams.net, PowerPoint, Excel, a mano, etc.).
-Arrastra la imagen/captura directamente a este editor — GitHub la sube
-y genera el enlace automáticamente._
+La EDT está orientada a entregables y sigue el modelo incremental de [04c](04c-Modelo-Ciclo-Vida). Cada incremento agrupa módulos del registro de requisitos y termina con su versión aceptada y liberada. Cada uno de los 41 RF aparece una sola vez. Los RNF transversales (MOD-00) se verifican en todos los incrementos. Los hitos del Paso 6 corresponden al cierre de los elementos 2 a 7 (Milestones del repositorio). El elemento 8 es un servicio continuo, no un producto: se incluye para que la EDT cubra todo el trabajo (regla del 100 %) y el Paso 6 le asigne esfuerzo. La propuesta técnica y económica es trabajo previo a la adjudicación y no se costea dentro del proyecto.
 
-<!-- Arrastra aquí la imagen del EDT -->
+<img width="2141" height="1127" alt="04-edt" src="https://github.com/user-attachments/assets/84076898-4819-43fc-b605-d7b7870e2ab7" />
+
+
+| Código | Elemento | Paquetes de trabajo y requisitos |
+|---|---|---|
+| 1 | **Gestión del proyecto** | 1.1 Contrato y actas de entrega parciales · 1.2 Plan del proyecto (PMP, estimación, cronograma, presupuesto) · 1.3 Informes de estado por incremento · 1.4 Registro de riesgos y planes de respuesta · 1.5 Plan de calidad, informes de calidad y tablero de métricas · 1.6 Líneas base y versiones controladas (v1 a v4) · 1.7 Informe de cierre y lecciones aprendidas |
+| 2 | **Fase de inicio** | 2.1 Línea base de requisitos aprobada · 2.2 Documento de arquitectura y resultado de la prueba de concepto de telemetría con los dos fabricantes (RSG-01) · 2.3 Entornos de desarrollo, pruebas y producción con despliegue continuo · 2.4 Guía de estilo e interfaz accesible (RNF-04) |
+| 3 | **Incremento 1 — Explorar y registrarse** | 3.1 Cuentas y perfil energético, MOD-08 (RF-07, RF-08, RF-40, RF-09, RF-10, RF-29) · 3.2 Comparador, MOD-01 (RF-01, RF-11, RF-12, RF-13) · 3.3 Catálogo, soporte y análisis de uso, MOD-06 (RF-30, RF-34, RF-35, RF-33) · 3.4 Versión v1 aceptada y liberada (informe de verificación, acta de aceptación, notas de versión, capacitación de administradores) |
+| 4 | **Incremento 2 — Comprar e instalar** | 4.1 Pagos y órdenes, MOD-04 (RF-18, RF-19, RF-20, RF-21, RNF-11) · 4.2 Panel de instaladores, MOD-05 (RF-22, RF-23, RF-24, RF-06) · 4.3 Gestión de instaladores y operación, MOD-06 (RF-32, RF-41, RF-38, RF-36) · 4.4 Informe de la primera auditoría de seguridad · 4.5 Versión v2 aceptada y liberada (con capacitación de instaladores) |
+| 5 | **Incremento 3 — Seguir y alertar** | 5.1 Seguimiento, MOD-02 (RF-26, RF-02, RF-25, RF-27, RNF-02) · 5.2 Alertas y mantenimiento, MOD-07 y MOD-05 (RF-39, RF-03, RF-04, RF-05, RF-28, RNF-10) · 5.3 Simulador de lecturas e informe de la prueba de carga (RNF-05) · 5.4 Versión v3 aceptada y liberada |
+| 6 | **Incremento 4 — Financiar y asesorar** | 6.1 Financiamiento y asesoría, MOD-03 y MOD-06 (RF-31, RF-14, RF-15, RF-16, RF-17, RF-37) · 6.2 Versión v4 aceptada y liberada (con capacitación de asesores) |
+| 7 | **Validación y entrega final** | 7.1 Acta de aceptación final con resultados SUS · 7.2 Informe de la segunda auditoría de seguridad · 7.3 Manual del administrador, guía del instalador y ayuda en línea · 7.4 Acta de entrega y transferencia a RenewPower |
+| 8 | **Operación técnica y mantenimiento (v1 al cierre)** | 8.1 Monitoreo y disponibilidad de producción (RNF-03) · 8.2 Soporte técnico de segundo nivel a los administradores · 8.3 Correcciones de errores liberadas como versiones menores (RNF-09) · 8.4 Mantenimiento de los entornos (certificados, parches, escalado) |
 
 ## 6. Índice de entregables del proyecto
 
