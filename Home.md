@@ -18,6 +18,10 @@ Registren aquí el reparto antes de empezar.
 | Angélica (`angosorioga-beep`) | Paso 7 — proceso 2 (riesgo): Integración (12207 §6.4.8), provisional |
 | Jacobo (`Jaurregos`) | Paso 7 — proceso 3: Evaluación y control del proyecto (12207 §6.3.2) |
 
+Además: Estefa sube el Paso 3 al repo oficial, Angélica el Paso 4 y Jacobo lidera el Paso 8 (PMP y contrato).
+
+> Reparto acordado en la reunión del 26-10. Los procesos del Paso 7 son provisionales hasta la selección por Pareto de `07a`, que hacen Estefa, Angélica y Jacobo cuando estén los riesgos (Paso 5) y la ruta crítica (Paso 6).
+
 ## Estado de la entrega
 
 | Paso | Contenido | Dónde vive | Estado |
