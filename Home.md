@@ -14,7 +14,7 @@ Registren aquí el reparto antes de empezar.
 |---|---|
 | Juan José (`juanjose8`) | Paso 5 — gestión de riesgos |
 | Nicolás (`Mr-Percival`) | Paso 6 — estimación, cronograma y presupuesto |
-| Estefa (`ebohorquez`) | Paso 7 — proceso 1: Aseguramiento de la calidad (12207 §6.3.8) |
+| Estefa (`ebohorquez`) | Paso 7 — proceso 1 (calidad): Definición de la arquitectura (12207 §6.4.4).
 | Angélica (`angosorioga-beep`) | Paso 7 — proceso 2 (riesgo): Integración (12207 §6.4.8), provisional |
 | Jacobo (`Jaurregos`) | Paso 7 — proceso 3: Evaluación y control del proyecto (12207 §6.3.2) |
 
