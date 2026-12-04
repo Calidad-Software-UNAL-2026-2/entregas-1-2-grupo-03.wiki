@@ -6,9 +6,40 @@ Identifique qué procesos del ciclo de vida del proyecto (caracterizados en [[03
 
 ### 1.1 Procesos vs. requisitos de calidad (no funcionales)
 
+Fuente: los 12 requisitos no funcionales del Paso 2 (RNF-01 a RNF-12, issues `[RNF-XX]`).
+
+Una fila por RNF, con la misma **regla de conteo** de la tabla 1.2: en la primera columna va **solo el proceso donde nace la causa** de que el requisito no se cumpla. Los procesos que solo lo verifican o lo vigilan se nombran en la tercera columna y no se cuentan. Por eso 6.4.9 Verificación y 6.3.8 Aseguramiento de la calidad no aparecen en la primera columna: comprueban la mayoría de los RNF, pero un umbral incumplido no nace en ellos, sino donde se decidió o se construyó lo que falla.
+
 | Proceso del ciclo de vida | ¿Está involucrado en la gestión de requisitos de calidad? (Cuál/Cuáles Requisitos) | Cómo se involucra |
 |---|---|---|
-| | | |
+| Definición de la arquitectura (6.4.4) | RNF-01 Tiempo de respuesta de las acciones críticas (< 2 s en el percentil 95) | **Nace aquí:** las capas, la caché de lecturas agregadas y la forma de ingerir los datos fijan el techo de rendimiento antes de construir. **Lo controlan:** 6.4.9, con la prueba de carga de 50 usuarios concurrentes, y 6.3.8. |
+| Integración (6.4.8) | RNF-02 Frescura de los datos de seguimiento (≤ 15 min) | **Nace aquí:** la antigüedad del dato depende de la frecuencia y los límites de consulta de las APIs de los fabricantes (RI-02). **Lo controlan:** 6.4.4, con el formato interno único de telemetría, y 6.4.9. |
+| Operación (6.4.12) | RNF-03 Disponibilidad del servicio (99,5 % mensual) | **Nace aquí:** la disponibilidad se gana o se pierde al operar el servicio: monitoreo cada minuto, atención de caídas y mantenimientos dentro de la ventana anunciada. **Lo controlan:** 6.3.7 Medición, con el monitor externo, y 6.4.4, con las réplicas. |
+| Definición del diseño (6.4.5) | RNF-04 Accesibilidad (WCAG 2.1 AA) | **Nace aquí:** el contraste, la navegación con teclado y las etiquetas para lector de pantalla se resuelven en el diseño de la interfaz y de los componentes (guía de estilo de ACT-04). **Lo controla:** 6.4.9, con la auditoría automatizada y la revisión manual. |
+| Definición de la arquitectura (6.4.4) | RNF-05 Escalabilidad (escalar horizontalmente sin cambiar el código) | **Nace aquí:** escalar agregando instancias sin tocar el código es una propiedad de la arquitectura (servicios sin estado detrás de un balanceador). **Lo controla:** 6.4.9, con la prueba de carga de ACT-16. |
+| Implementación (6.4.7) | RNF-06 Cifrado en tránsito y auditorías de seguridad | **Nace aquí:** los hallazgos críticos de las auditorías salen de cómo se codifica y se configura cada *endpoint*. **Lo controlan:** 6.4.9 y 6.3.8, con las auditorías de ACT-12 y ACT-21. |
+| Definición del diseño (6.4.5) | RNF-07 Usabilidad medida con SUS (> 70) | **Nace aquí:** un SUS bajo viene de un diseño de interacción poco intuitivo para usuarios sin conocimientos técnicos. **Lo controla:** 6.4.11, con la prueba SUS de al menos 10 usuarios. |
+| Implementación (6.4.7) | RNF-08 Confiabilidad (< 1 % de fallas percibidas al mes) | **Nace aquí:** las fallas que ve el usuario son defectos introducidos al construir. **Lo controlan:** 6.4.9, que los detecta antes de liberar, y 6.4.13, que los corrige en producción. |
+| Mantenimiento (6.4.13) | RNF-09 Mantenibilidad (críticos en ≤ 48 h, demás en ≤ 7 días) | **Nace aquí:** los plazos de corrección dependen de cómo se atienden y priorizan los errores en producción. **Lo controla:** 6.3.7, con el tablero de RF-33. |
+| Integración (6.4.8) | RNF-10 Oportunidad de la alerta de bajo rendimiento (≤ 15 min) | **Nace aquí:** la alerta depende del flujo entre la ingesta de lecturas (RI-02, RI-04) y el servicio de notificaciones (RI-03). **Lo controla:** 6.4.9. |
+| Definición de la arquitectura (6.4.4) | RNF-11 Protección de los datos de pago | **Nace aquí:** que la plataforma nunca guarde la tarjeta y delegue en la tokenización de la pasarela (RI-01) es una decisión de privacidad por diseño. Es la misma causa de RSG-07 en la tabla 1.2. **Lo controlan:** 6.4.8, que conecta la pasarela, y 6.3.8, con la revisión del esquema y de los logs en cada auditoría. |
+| Definición de la arquitectura (6.4.4) | RNF-12 Protección de datos personales (Ley 1581 de 2012) | **Nace aquí:** dónde se guardan, se cifran y se envían los datos personales, y dónde queda registrada cada autorización, se decide en la arquitectura. Es la misma causa de RSG-07. **Lo controlan:** 6.4.7, que lo construye, y 6.3.8. |
+
+**Conteo de la dimensión calidad** (entra al Pareto conjunto de la sección 2):
+
+| Proceso | RNF donde nace la causa | Veces | % | % acumulado |
+|---|---|---:|---:|---:|
+| Definición de la arquitectura (6.4.4) | RNF-01, RNF-05, RNF-11, RNF-12 | 4 | 33 % | 33 % |
+| Integración (6.4.8) | RNF-02, RNF-10 | 2 | 17 % | 50 % |
+| Implementación (6.4.7) | RNF-06, RNF-08 | 2 | 17 % | 67 % |
+| Definición del diseño (6.4.5) | RNF-04, RNF-07 | 2 | 17 % | 83 % |
+| Operación (6.4.12) | RNF-03 | 1 | 8 % | 92 % |
+| Mantenimiento (6.4.13) | RNF-09 | 1 | 8 % | 100 % |
+| **Total** | | **12** | **100 %** | |
+
+Definición de la arquitectura es el primer proceso del conteo de calidad: ahí nace la causa de un tercio de los RNF, los de rendimiento (RNF-01), escalabilidad (RNF-05) y protección de datos (RNF-11 y RNF-12). Además, en la tabla 1.2 es donde nace RSG-07, el riesgo de incumplir la protección de datos.
+
+**Cambio frente al reparto del 26-10.** El proceso provisional de esta dimensión era 6.3.8 Aseguramiento de la calidad. Con la regla de conteo queda sin marcas, porque asegurar la calidad detecta que un RNF no se cumple pero no origina la falla. Lo que manda es el análisis y no el reparto, así que se caracteriza 6.4.4. El proceso 6.3.8 sigue en el mapa de [03a](03a-Mapa-Procesos-Caracterizacion) y aparece aquí como control de RNF-01, RNF-06, RNF-11 y RNF-12.
 
 ### 1.2 Procesos vs. riesgos
 
@@ -59,5 +90,6 @@ A partir de las tres tablas anteriores, seleccione un mínimo de tres (3) proces
 | Proceso | Relacionado con (calidad / riesgos / ruta crítica) | Justificación de la selección |
 |---|---|---|
 | [Integración (6.4.8)](07d-Proceso-Integracion) | Riesgos | En la tabla 1.2, 6.4.8 es el proceso donde nace la causa de 4 de los 12 riesgos de la línea base (RSG-01, RSG-03, RSG-05 y RSG-10), un 33 %, y es el primero del conteo de riesgos. Esos riesgos aparecen al unir la plataforma con servicios que la consultora no controla (RI-01, RI-02 y RI-04), suman el 46 % del VME e incluyen los dos únicos riesgos Críticos. |
+| [Definición de la arquitectura (6.4.4)](07c-Proceso-Arquitectura) | Calidad y riesgos | En la tabla 1.1, 6.4.4 es el proceso donde nace la causa de 4 de los 12 RNF (RNF-01, RNF-05, RNF-11 y RNF-12), un 33 %, y es el primero del conteo de calidad. En la tabla 1.2 también origina RSG-07 (protección de datos, Alto). El rendimiento, la escalabilidad y la privacidad se deciden antes de construir y se corrigen caro después. |
 
 > Por cada proceso de esta tabla, cree una página de caracterización a partir del molde [[07b-Molde-Caracterizacion-Proceso]] — cree una página nueva (Wiki → New Page) con el nombre `07c-Proceso-<Nombre>` (luego `07d-Proceso-<Nombre>`, y así sucesivamente) y copie en ella el contenido del molde y enlácela desde esta tabla y desde `_Sidebar.md`.
