@@ -18,11 +18,11 @@
 
 | Rol / Responsabilidad | Integrante | Estado | Fecha |
 | :--- | :--- | :--- | :--- |
-| **Coordinación e integración del PMP (GP)** |  | Elaborado | 06-11-2026 |
-| **Planificación, estimación y presupuesto (§5)** |  | Elaborado | 06-11-2026 |
-| **Gestión de riesgos (§8)** |  | Elaborado | 06-11-2026 |
-| **Aseguramiento de calidad (§6, §8) y Revisión cruzada** |  | Revisado / Aprobado | 07-11-2026 |
-| **Entrega del producto (§7)** |  | Elaborado | 06-11-2026 |
+| **Coordinación e integración del PMP (GP)** | Jacobo | Elaborado | 06-11-2026 |
+| **Planificación, estimación y presupuesto (§5)** | Nicolás | Elaborado | 06-11-2026 |
+| **Gestión de riesgos (§8)** | Juan José | Elaborado | 06-11-2026 |
+| **Aseguramiento de calidad (§6, §8) y Revisión cruzada** | Estefa | Revisado / Aprobado | 07-11-2026 |
+| **Entrega del producto (§7)** | Angélica | Elaborado | 06-11-2026 |
 | **Aceptación del Cliente (Contraparte)** | Representante Legal — RenewPower | Pendiente de adjudicación | 18-01-2027 |
 
 ---
@@ -33,9 +33,9 @@ El presente PMP se gestiona como un documento vivo durante todo el ciclo de vida
 
 | Versión | Fecha | Secciones afectadas | Descripción del cambio | Autor(es) |
 | :--- | :--- | :--- | :--- | :--- |
-| `v0.1` | 04-11-2026 | Preliminares, §1–§4, Tabla de brechas | Estructura base conforme a ISO/IEC/IEEE 16326:2009 y síntesis de Pasos 1 a 4. |  |
+| `v0.1` | 04-11-2026 | Preliminares, §1–§4, Tabla de brechas | Estructura base conforme a ISO/IEC/IEEE 16326:2009 y síntesis de Pasos 1 a 4. | Nicolas |
 | `v0.9` | 06-11-2026 | §5, §6, §7, §8, §9 | Integración de subsecciones de planificación, control, entrega y procesos de soporte. | Equipo Grupo 03 |
-| `v1.0` | 07-11-2026 | Todas las secciones | Incorporación de observaciones de revisión cruzada y consolidación de línea base de oferta. |  |
+| `v1.0` | 07-11-2026 | Todas las secciones | Incorporación de observaciones de revisión cruzada y consolidación de línea base de oferta. | Equipo Grupo 03 |
 
 ---
 
