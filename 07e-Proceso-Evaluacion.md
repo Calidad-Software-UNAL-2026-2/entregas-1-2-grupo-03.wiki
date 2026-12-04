@@ -1,0 +1,32 @@
+# Paso 7e — Caracterización del proceso: Evaluación y control del proyecto
+
+---
+
+## 1. Identificación del proceso
+
+- **Nombre del proceso:** Evaluación y control del proyecto — ISO/IEC/IEEE 12207:2017 **6.3.2 *Project assessment and control process*** y CMMI-DEV v1.3 **PMC, Monitorización y Control del Proyecto**.
+- **Relacionado con (de la tabla de selección de 07a):** Ruta crítica.
+- **Justificación de la selección** *(copiada de la sección 2 de `07a`)*: En la tabla 1.3, 6.3.2 es causa directa de cierre en ACT-23 (1 de 11 actividades críticas, 9,1 %) y actúa como control transversal en los 6 hitos (H1 a H6). Al tener cuatro incrementos encadenados (v1 a v4) en 26 semanas y 11 actividades con holgura cero, detectar tarde o no corregir un desvío en un incremento arrastra el retraso hasta el cierre y compromete la entrega final.
+
+## 2. Caracterización según ISO/IEC/IEEE 12207:2017
+
+**Propósito (6.3.2.1).** «The purpose of the Project Assessment and Control process is to assess if the plans are aligned and feasible; determine the status of the project, technical and process performance; and direct execution to help ensure that the performance is according to plans and schedules, within projected budgets, to satisfy technical objectives.» [El propósito del proceso de Evaluación y control del proyecto es evaluar si los planes están alineados y son factibles; determinar el estado del proyecto, el desempeño técnico y el desempeño del proceso; y dirigir la ejecución para ayudar a asegurar que el desempeño se ajuste a los planes y cronogramas, dentro de los presupuestos proyectados, para satisfacer los objetivos técnicos.]
+
+| Actividad / tarea de la norma | Decisión | Justificación |
+|---|---|---|
+| **6.3.2.3 1. Plan for project assessment and control.** — 1.1 «Define the project assessment and control strategy.» | **Se aplica** | Define la cadencia de seguimiento semanal sobre el *Roadmap* y la curva S, junto con las revisiones formales en los hitos H1 a H6 a lo largo de las 26 semanas con el equipo de 8 personas. |
+| **6.3.2.3 2. Assess the project.** — 2.1 «Assess alignment of project objectives and plans with the project context.» | **Se aplica** | Verifica que el plan de cada incremento siga alineado con el contexto de RenewPower (4 incrementos, 26 semanas, cumplimiento de Ley 1581 de 2012 y contratación externa a cargo del cliente). |
+| **6.3.2.3 2. Assess the project.** — 2.2 «Assess management and technical plans against objectives to determine adequacy and feasibility.» | **Se aplica** | Revisa si la planificación técnica y de gestión sigue siendo factible frente a las metas de cada incremento (14, 12, 9 y 6 RF) y a la capacidad real del equipo. |
+| **6.3.2.3 2. Assess the project.** — 2.3 «Assess project and technical status against appropriate plans to determine actual and projected cost, schedule, and performance variances.» | **Se aplica** | Compara el avance real, el presupuesto/curva S y las fechas de las 11 actividades con holgura cero (ACT-02 a ACT-23) frente a lo planificado para detectar desvíos actuales y proyectados. |
+| **6.3.2.3 2. Assess the project.** — 2.4 «Assess the adequacy of roles, responsibilities, accountabilities, and authorities.» | **Se aplica** | Comprueba que las responsabilidades del gerente de proyecto, los 7 integrantes técnicos y los roles de RenewPower estén claros y sin cuellos de botella. |
+| **6.3.2.3 2. Assess the project.** — 2.5 «Assess the adequacy and availability of resources.» | **Se aplica** | Evalúa la disponibilidad de tiempo del equipo, entornos, herramientas y reservas de gestión/contingencia del Paso 6 frente a las tareas críticas. |
+| **6.3.2.3 2. Assess the project.** — 2.6 «Assess progress using measured achievement and milestone completion.» | **Se aplica** | Mide el avance real por entregables completados, métricas y cierre de hitos (H1 a H6) antes de avanzar a la siguiente etapa. |
+| **6.3.2.3 2. Assess the project.** — 2.7 «Conduct required management and technical reviews, audits and inspections.» | **Se aplica** | Integra las revisiones de avance e hitos y los resultados de revisiones/auditorías (como ACT-12 y ACT-21) para tomar decisiones de gestión. |
+| **6.3.2.3 2. Assess the project.** — 2.8 «Monitor critical processes and new technologies.» | **Se aplica** | Vigila procesos críticos (como integración de telemetría/pagos o validación) y madurez tecnológica en pruebas de concepto y prototipos (por ejemplo, ACT-02). |
+| **6.3.2.3 2. Assess the project.** — 2.9 «Analyze measurement results and make recommendations.» | **Se aplica** | Analiza métricas de avance, desvíos y tendencias para recomendar acciones correctivas o preventivas sobre las actividades críticas del cronograma. |
+| **6.3.2.3 2. Assess the project.** — 2.10 «Record and provide status and findings from assessment tasks.» | **Se aplica** | Registra y comunica el estado y los hallazgos de las revisiones semanales, incidencias y cierres de hito a las partes interesadas. |
+| **6.3.2.3 2. Assess the project.** — 2.11 «Monitor process execution within the project.» | **Se aplica** | Revisa tendencias de ejecución de los procesos del proyecto frente a los objetivos planificados, coordinando mejoras con calidad/procesos cuando corresponde. |
+| **6.3.2.3 3. Control the project.** — 3.1 «Initiate necessary actions needed to address identified issues.» | **Se aplica** | Abre y dirige acciones correctivas cuando una actividad crítica o un hito presenta desvíos significativos (por ejemplo, retrasos que superan su desviación estándar PERT). |
+| **6.3.2.3 3. Control the project.** — 3.2 «Initiate necessary project replanning.» | **Se aplica parcialmente** | Replanifica actividades o incrementos siguientes si cambian supuestos o se acumulan retrasos, conservando el marco general de 26 semanas y 4 incrementos. |
+| **6.3.2.3 3. Control the project.** — 3.3 «Initiate change actions when there is a contractual change to cost, time or quality due to the impact of an acquirer or supplier request.» | **Se aplica** | Canaliza cambios que afecten alcance, tiempo o calidad ante RenewPower y el plan de gestión del proyecto cuando una solicitud modifica la línea base. |
+| **6.3.2.3 3. Control the project.** — 3.4 «Authorize the project to proceed toward the next milestone or event, if justified.» | **Se aplica** | Actúa como compuerta formal al cierre de cada hito (H1 a H6) para autorizar el paso al siguiente incremento o el cierre final (ACT-23). |
