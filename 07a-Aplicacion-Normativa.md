@@ -79,9 +79,38 @@ Integración es el primer proceso del conteo de riesgos. Además concentra los d
 
 ### 1.3 Procesos vs. ruta crítica del cronograma
 
+Fuente: cronograma PERT/CPM del Paso 6 (11 actividades con holgura 0 y etiqueta `ruta-critica`, hitos `H1` a `H6`).
+
+Una fila por actividad crítica (holgura 0). **Regla de conteo:** en la primera columna va **solo el proceso donde nace la causa** del posible retraso, que es el que se cuenta en el Pareto. Los procesos que solo controlan o participan sin originar el desvío se nombran en la tercera columna y no se cuentan. Por eso `6.3.2 Evaluación y control del proyecto` no aparece en la primera columna en todas las filas: monitorea y controla todo el cronograma, pero solo se cuenta donde nace la causa raíz específica (`ACT-23`).
+
 | Proceso del ciclo de vida | ¿Está involucrado en la ruta crítica del cronograma? (Cuál/Cuáles Actividades) | Cómo se involucra |
 |---|---|---|
-| | | |
+| Definición de la arquitectura (6.4.4) | ACT-02 Arquitectura y prueba de concepto de telemetría con los dos fabricantes (H1) | **Nace aquí:** si la definición de la arquitectura de ingesta o la prueba de concepto con las API de los dos fabricantes falla o se retrasa, frena el arranque del ciclo hacia v1. **Lo controlan:** 6.3.2, con el seguimiento de hitos y el *Roadmap*, y 6.3.4, si se activa el riesgo asociado. |
+| Implementación (6.4.7) | ACT-07 Catálogo, soporte y análisis de uso (MOD-06, parte) (H2) | **Nace aquí:** un retraso en la construcción de estos módulos en React/Node.js/NoSQL desplaza el cierre de v1. **Lo controlan:** 6.3.2, revisando avance semanal y curva S, y 6.4.9 / 6.3.8 en verificación/calidad. |
+| Validación (6.4.11) | ACT-08 Validación y liberación de la v1 (H2) | **Nace aquí:** si la validación con el cliente o la prueba SUS de aceptación de la versión 1 no cierra a tiempo, se bloquea la liberación de v1. **Lo controlan:** 6.3.2, como compuerta de autorización del hito H2. |
+| Integración (6.4.8) | ACT-09 Pagos y órdenes de compra (MOD-04) (H3) | **Nace aquí:** la integración del flujo de compras y pagos con la pasarela externa puede presentar fallos o demoras de acople. **Lo controlan:** 6.3.2, monitoreando avance de v2, y 6.1.2 / 6.3.4 por dependencia externa. |
+| Aseguramiento de la calidad (6.3.8) | ACT-12 Primera auditoría de seguridad (atención y correcciones) (H3) | **Nace aquí:** la ejecución de la auditoría de seguridad y el cierre de sus hallazgos pueden extender el plazo de H3. **Lo controlan:** 6.3.2, evaluando el impacto en el cronograma y la liberación de v2. |
+| Integración (6.4.8) | ACT-15 Alertas y mantenimiento (MOD-07 y RF-05) (H4) | **Nace aquí:** la integración de ingesta de datos y alertas sobre instalaciones activas presenta alta complejidad y puede retrasar v3. **Lo controlan:** 6.3.2, con seguimiento semanal, desviación PERT y acciones correctivas si se supera. |
+| Validación (6.4.11) | ACT-17 Validación y liberación de la v3 (H4) | **Nace aquí:** si la validación de v3 (instalaciones piloto/lecturas o criterios de aceptación) se demora, frena el paso a v4. **Lo controlan:** 6.3.2, en la revisión de hito H4. |
+| Definición de necesidades y requisitos de los interesados (6.4.2) | ACT-18 Financiamiento y asesoría (MOD-03 y RF-31) (H5) | **Nace aquí:** indefiniciones o cambios en las necesidades y condiciones de interesados/entidades financieras atrasan la especificación y entrega de v4. **Lo controlan:** 6.3.2 y 6.3.5 mediante control de cambios y seguimiento de hito H5. |
+| Validación (6.4.11) | ACT-19 Validación y liberación de la v4 (H5) | **Nace aquí:** si la validación y aceptación de v4 no se completa a tiempo, se retrasa la entrada al cierre final (H6). **Lo controlan:** 6.3.2, autorizando o reteniendo el avance hacia H6. |
+| Aseguramiento de la calidad (6.3.8) | ACT-21 Segunda auditoría de seguridad (atención y correcciones) (H6) | **Nace aquí:** los hallazgos y correcciones de la segunda auditoría de seguridad previa al cierre pueden atrasar la entrega final. **Lo controlan:** 6.3.2, verificando condiciones de cierre en H6. |
+| Evaluación y control del proyecto (6.3.2) | ACT-23 Acta de entrega y transferencia a RenewPower (H6) | **Nace aquí:** si falla el consolidado de control, revisión de entregables/métricas y autorización formal de transferencia al final de las 26 semanas, se bloquea el cierre. **Lo controlan:** 6.3.2 (y 6.4.10 en la transición operativa). |
+
+**Conteo de la dimensión ruta crítica** (entra al Pareto conjunto de la sección 2):
+
+| Proceso | Actividades donde nace la causa | Veces | % | % acumulado |
+|---|---|---:|---:|---:|
+| Validación (6.4.11) | ACT-08, ACT-17, ACT-19 | 3 | 27,3 % | 27,3 % |
+| Integración (6.4.8) | ACT-09, ACT-15 | 2 | 18,2 % | 45,5 % |
+| Aseguramiento de la calidad (6.3.8) | ACT-12, ACT-21 | 2 | 18,2 % | 63,7 % |
+| Definición de la arquitectura (6.4.4) | ACT-02 | 1 | 9,1 % | 72,8 % |
+| Definición de necesidades y requisitos de los interesados (6.4.2) | ACT-18 | 1 | 9,1 % | 81,9 % |
+| Implementación (6.4.7) | ACT-07 | 1 | 9,1 % | 91,0 % |
+| Evaluación y control del proyecto (6.3.2) | ACT-23 | 1 | 9,1 % | 100,0 % |
+| **Total** | | **11** | **100 %** | |
+
+Validación (`6.4.11`), Integración (`6.4.8`) y Aseguramiento de la calidad (`6.3.8`) concentran 7 de las 11 actividades con holgura cero (63,7 % del conteo de ruta crítica). De forma transversal, Evaluación y control del proyecto (`6.3.2`) controla el cumplimiento de hitos y desvíos en toda la cadena crítica.
 
 ## 2. Selección consolidada (mínimo 3, principio de Pareto)
 
@@ -91,5 +120,6 @@ A partir de las tres tablas anteriores, seleccione un mínimo de tres (3) proces
 |---|---|---|
 | [Integración (6.4.8)](07d-Proceso-Integracion) | Riesgos | En la tabla 1.2, 6.4.8 es el proceso donde nace la causa de 4 de los 12 riesgos de la línea base (RSG-01, RSG-03, RSG-05 y RSG-10), un 33 %, y es el primero del conteo de riesgos. Esos riesgos aparecen al unir la plataforma con servicios que la consultora no controla (RI-01, RI-02 y RI-04), suman el 46 % del VME e incluyen los dos únicos riesgos Críticos. |
 | [Definición de la arquitectura (6.4.4)](07c-Proceso-Arquitectura) | Calidad y riesgos | En la tabla 1.1, 6.4.4 es el proceso donde nace la causa de 4 de los 12 RNF (RNF-01, RNF-05, RNF-11 y RNF-12), un 33 %, y es el primero del conteo de calidad. En la tabla 1.2 también origina RSG-07 (protección de datos, Alto). El rendimiento, la escalabilidad y la privacidad se deciden antes de construir y se corrigen caro después. |
+| [Evaluación y control del proyecto (6.3.2)](07e-Proceso-Evaluacion-Control-Proyecto) | Ruta crítica | En la tabla 1.3, 6.3.2 es causa directa de cierre en `ACT-23` (1 de 11 actividades críticas, 9,1 %) y actúa como control transversal en los 6 hitos (`H1` a `H6`). Al tener cuatro incrementos encadenados (`v1` a `v4`) en 26 semanas y 11 actividades con holgura cero, detectar tarde o no corregir un desvío en un incremento arrastra el retraso hasta el cierre y compromete la entrega final. |
 
 > Por cada proceso de esta tabla, cree una página de caracterización a partir del molde [[07b-Molde-Caracterizacion-Proceso]] — cree una página nueva (Wiki → New Page) con el nombre `07c-Proceso-<Nombre>` (luego `07d-Proceso-<Nombre>`, y así sucesivamente) y copie en ella el contenido del molde y enlácela desde esta tabla y desde `_Sidebar.md`.
