@@ -150,3 +150,97 @@ El presupuesto valora las horas de cada rol con base en la *Guía Salarial Tecno
 *Detalle: [06a-Intro-Estimacion](06a-Intro-Estimacion.md) y [06b-Presupuesto-Curva-S](06b-Presupuesto-Curva-S.md).*
 
 ---
+
+## 5. Project planning (Planificación del proyecto)
+
+*(Responsable de síntesis: **Nicolás** — integrar/verificar narrativa final con cifras de `06a` y `06b`)*
+
+La planificación del proyecto parte de la medición funcional del tamaño mediante **FPA**, descomponiendo los **41 RF** en **63 procesos elementales** y **17 archivos lógicos**, lo que arroja **368 UFP** y **412 PF ajustados**. Aplicando una productividad base de `12 h/PF`, el desarrollo requiere **4.944 horas**; al incorporar la fase de inicio (`10 %`), validación por incremento (`5 %`), gestión del proyecto, operación técnica y cierre, el esfuerzo total asciende a **6.364 horas**. La conciliación de carga y recursos (`CMMI PP SP 3.2`) demostró que un equipo de 5 personas solo aporta `5.200 h` en 26 semanas y entregaría `v1` en el día hábil `51,2` (incumpliendo el límite del día `44` / `18-03-2027`), por lo que se consolidó un equipo de **8 integrantes** que permite aceptar `v1` en el día hábil `40,6` (`15-03-2027`). No se incluye plan de capacitación técnica del equipo (`5.5.1.4`) porque los roles contratados poseen entre 3 y 8 años de experiencia y la incertidumbre de telemetría se resuelve mediante prueba de concepto (`ACT-02`).
+
+El cronograma se modela mediante una red **PERT-CPM** de **23 actividades discretas** (`ACT-01` a `ACT-23`) y **2 actividades continuas** (gestión y operación técnica), considerando días hábiles en Colombia entre el **18-01-2027** y el **16-07-2027** (`123 días hábiles` disponibles). La ruta crítica tiene una duración esperada de **119,2 días hábiles**, dejando una **reserva de cronograma de 3,8 días hábiles** y una probabilidad de cumplimiento del **81 %**. En las actividades expuestas a incertidumbre de integración externa (`ACT-02`, `ACT-14`, `ACT-15` y `ACT-18`), el escenario pesimista (`P`) se ponderó por `1,25`.
+
+#### Tabla 1: Hitos principales y criterios de logro (`H1` a `H6`)
+
+| Hito | Fecha (Semana) | Criterio de logro y compuerta de decisión |
+| :--- | :--- | :--- |
+| **H1 — Fase de inicio completa** | 04-02-2027 (S3) | Línea base de requisitos y arquitectura aprobadas; entornos dev/test/prod con CI/CD operativos (`ACT-03`). **Prueba de concepto (`ACT-02`):** recepción de lecturas reales de los 2 fabricantes cada `≤ 15 min` durante 3 días (si uno falla, pasa a carga por archivo según contingencia de `RSG-01`). |
+| **H2 — `v1` aceptada y liberada** | 15-03-2027 (S9) | Acta firmada en ventana de 3 días hábiles, `SUS > 70` (`≥ 10` usuarios), 0 defectos críticos abiertos y `v1` (14 RF) en producción antes del límite contractual (`18-03-2027`). |
+| **H3 — `v2` aceptada y liberada** | 28-04-2027 (S15) | Criterios de H2 sobre `v2` (12 RF) + informe de primera auditoría de seguridad (`ACT-12`) sin hallazgos críticos abiertos. |
+| **H4 — `v3` aceptada y liberada** | 02-06-2027 (S20) | Criterios de H2 sobre `v3` (9 RF) + prueba de carga (`RNF-05`) superada con simulador de lecturas. |
+| **H5 — `v4` aceptada y liberada** | 29-06-2027 (S24) | Criterios de H2 sobre `v4` (6 RF) + capacitación a asesores financieros. |
+| **H6 — Entrega final y transferencia** | 13-07-2027 (S26) | Acta de aceptación final con SUS, informe de segunda auditoría (`ACT-21`), manuales entregados y acta de transferencia firmada. |
+
+El presupuesto valora las horas de cada rol con base en la *Guía Salarial Tecnología Colombia 2025* (Michael Page) más el `51,85 %` de factor prestacional (ej. Desarrollador Back-End a `COP 113.889/hora`), alcanzando un total acumulado de **COP 826,8 millones** en la semana 26 (con un hito de ejecución del `39 %`, equivalente a **COP 323,8 millones**, al cerrar `v1` en la semana 9). La Curva S diferencia las estimaciones de costo de actividades, la línea base de costos (con reserva de contingencia) y el presupuesto total (con reserva de gestión). No existe plan de compras ni adquisiciones (`5.5.3`) por parte de la consultora, dado que RenewPower asume los costos de nube, pasarela, APIs externas y auditorías bajo los siguientes compromisos temporales:
+
+#### Tabla 2: Compromisos y dependencias externas a cargo de RenewPower
+
+| Entregable / Compromiso de RenewPower | Actividad dependiente | Fecha límite (`LS`) |
+| :--- | :--- | :--- |
+| Cuentas de nube y credenciales API/sandbox de los 2 fabricantes | `ACT-02` y `ACT-03` (ruta crítica) | 18-01-2027 (firma) |
+| Usuarios representativos para SUS y ventana de aceptación de 3 días | `ACT-08`, `ACT-13`, `ACT-17`, `ACT-19` | 10-03-2027 (primera validación) |
+| Auditor de seguridad contratado para primera auditoría | `ACT-12` (ruta crítica) | 20-04-2027 |
+| Acuerdos firmados con entidades financieras y acceso a su API | `ACT-18` (ruta crítica) | 02-06-2027 |
+| Auditor de seguridad contratado para segunda auditoría | `ACT-21` (ruta crítica) | 29-06-2027 |
+
+*Detalle: [06a-Intro-Estimacion](06a-Intro-Estimacion.md) y [06b-Presupuesto-Curva-S](06b-Presupuesto-Curva-S.md).*
+
+---
+
+## 6. Project assessment and control (Evaluación y control del proyecto)
+
+La evaluación y el control del proyecto se rigen por los procesos **ISO/IEC/IEEE 12207 `6.3.2` (*Project Assessment and Control*)** y **CMMI-DEV `PMC`**, combinando seguimiento semanal continuo sobre el *Roadmap* de GitHub Projects y la Curva S con revisiones formales de compuerta en cada uno de los seis hitos (`H1` a `H6`). En cada ciclo se contrastan el avance real, el consumo de horas de los 8 integrantes, el gasto acumulado y las fechas de las actividades de ruta crítica (`ACT-02` a `ACT-23`) frente a la línea base para detectar desvíos tempranos.
+
+El **control de cambios de alcance, requisitos, cronograma y presupuesto** opera mediante solicitudes formalizadas en Issues. Ningún cambio sobre la línea base de los 41 RF, 12 RNF, la arquitectura o los hitos se ejecuta sin evaluación previa de impacto en esfuerzo, costo y ruta crítica: los cambios técnicos internos que no alteran el contrato son aprobados por el Líder Técnico, QA y el Gerente de Proyecto, mientras que cualquier modificación que afecte alcance contractual, plazos, precios o compromisos externos requiere aprobación escrita de RenewPower y actualización de este PMP. Si una actividad crítica supera su desviación estándar PERT, el Gerente de Proyecto activa acciones correctivas, reasigna holguras o gestiona el uso de la reserva de contingencia (si responde a un riesgo identificado) o de la reserva de gestión (si es un imprevisto, a razón aproximada de `COP 1,5 millones` por día hábil adicional de estructura).
+
+*(Complemento de calidad — **Estefa**: resumir aquí en 1 párrafo el control de aseguramiento de calidad sobre productos/procesos y el cierre de no conformidades).*
+
+La gestión de subcontratistas (`5.6.6`) no aplica por ausencia de subcontratación. El **cierre del proyecto** (`ACT-23`, hito `H6`) formaliza la entrega de manuales de operación, administración y usuario, el cierre de incidencias abiertas, la firma del acta de aceptación final y transferencia a RenewPower, y la documentación de lecciones aprendidas.
+
+*Detalle: [02a-Tailoring-Normativo-Requisitos](02a-Tailoring-Normativo-Requisitos.md), [07c-Proceso-Arquitectura](07c-Proceso-Arquitectura.md) y [07e-Proceso-Evaluacion-Control-Proyecto](07e-Proceso-Evaluacion-Control-Proyecto.md).*
+
+---
+
+## 7. Product delivery (Entrega del producto)
+
+**Enfoque de entrega.** RenewPower se entrega en cuatro versiones liberadas a producción, siguiendo el modelo incremental: v1 (Explorar y registrarse, 14 RF) en el hito H2 (15-03-2027), v2 (Comprar e instalar, 12 RF) en H3 (28-04-2027), v3 (Seguir y alertar, 9 RF) en H4 (02-06-2027) y v4 (Financiar y asesorar, 6 RF) en H5 (29-06-2027). La entrega final y la transferencia son el hito H6 (13-07-2027). Cada versión se integra según la estrategia de integración (12207 6.4.8 y CMMI PI SP 3.4, ver 07d): primero los componentes internos y luego cada servicio externo contra su *sandbox*. Después pasa por verificación (6.4.9) y validación (6.4.11), y solo sale a producción con el acta de aceptación de RenewPower: SUS mayor a 70 con al menos 10 usuarios (RNF-07), ningún defecto crítico abierto y, en v2, el informe de la primera auditoría sin hallazgos críticos abiertos.
+
+**Flujo de información.** Dentro del equipo, cada integración deja sus resultados y anomalías en issues con la interfaz afectada (RI-01 a RI-05). Si una anomalía cumple el disparador de un riesgo, el dueño del RSG-xx lo recibe. Hacia afuera, RenewPower recibe en cada hito el informe de verificación, las notas de versión y el acta para firmar. RenewPower, a su vez, debe entregar a tiempo lo que contrata: las credenciales de *sandbox* de la pasarela cinco días hábiles antes de ACT-09, los acuerdos con los dos fabricantes antes de la prueba de concepto (H1) y los acuerdos con las entidades financieras antes del 02-06-2027. La consultora no adquiere ninguno de esos servicios (6.1.1 excluido).
+
+**Empaquetado y entrega.** No hay entrega física. Cada versión se despliega por el *pipeline* de despliegue continuo del entorno de pruebas a producción (ACT-03), etiquetada con su número de versión y con la posibilidad de volver a la versión anterior. Un ejemplo es la contingencia de RSG-04: congelar los pagos y revertir a una versión sin cobro. Si un fabricante no supera la prueba de concepto, v3 se entrega con ese fabricante por carga de archivo, como dice la contingencia de RSG-01.
+
+**Documentación para el cliente.** Cada versión lleva notas de versión y capacitación para los administradores de RenewPower (EDT 3.4). En la entrega final (H6) se entregan los manuales de usuario, de operación y de mantenimiento, el informe de la segunda auditoría y el acta de entrega firmada.
+
+*Detalle: [04c-Modelo-Ciclo-Vida](04c-Modelo-Ciclo-Vida.md), [06b-Presupuesto-Curva-S](06b-Presupuesto-Curva-S.md) (criterios de H1 a H6) y [07d-Proceso-Integracion](07d-Proceso-Integracion.md).*
+
+---
+
+## 8. Supporting process plans (Planes de procesos de soporte)
+
+* **Gestión de riesgos (`5.8.3` — Juan José):** Se ejecuta conforme a ISO/IEC/IEEE 12207 `6.3.4` y CMMI `RSKM` sobre una línea base de **12 riesgos identificados (`RSG-01` a `RSG-12`)** clasificados en categorías de integración, datos, seguridad, cumplimiento, calendario, alcance, recursos y adopción. Cada riesgo documenta contexto, condición, consecuencia, probabilidad, impacto, Valor Monetario Esperado (`VME`, base para la reserva de contingencia), responsable, estrategia (evitar, mitigar, aceptar o transferir contractualmente a RenewPower), disparador y plan de contingencia (como la carga por archivo en `RSG-01` o la reversión de pagos en `RSG-04`). El registro se revisa semanalmente y al cierre de cada incremento; los riesgos críticos o altos se escalan al Gerente de Proyecto o a RenewPower si afectan el contrato. *(Juan José: ajustar o ampliar cifras clave de VME/reserva si aplica).*
+* **Aseguramiento de la calidad (`5.8.6` — Estefa):** *(Estefa: redactar en 1 párrafo la síntesis del plan de calidad bajo 12207 `6.3.8` / CMMI `PPQA`, verificaciones independientes de adherencia a estándares, auditorías internas de artefactos, privacidad por diseño `RNF-11`/`RNF-12` y control de los umbrales de RNF).*
+* **Gestión de configuración, información y decisiones (`5.8.2`, `5.8.4`, `5.8.5`):** Todo código, diagrama de arquitectura, plan y documentación vive bajo control de versiones en GitHub, etiquetando formalmente las líneas base en `H1` (requisitos y arquitectura) y en cada liberación (`v1` a `v4`). Las decisiones técnicas y arquitectónicas críticas (como la selección de arquitectura modular replicada en `ACT-02`) se registran con alternativas y justificación (`6.3.3`). La comunicación interna opera mediante tablero Kanban/Roadmap e Issues trazables por `RF`, `RNF` y `RI`, mientras que los reportes formales hacia RenewPower se canalizan mediante informes de verificación, notas de versión y actas por hito (`6.3.6`).
+* **Medición, revisiones, auditorías y V&V (`5.8.7`, `5.8.8`, `5.8.9`):** El desempeño se mide mediante indicadores de avance de hitos, desviación de cronograma/costo (Curva S), densidad de defectos (`< 1 %` fallas mensuales), tiempos de respuesta (`< 2 s`), disponibilidad (`99,5 %`) y puntajes `SUS > 70` (`6.3.7`). Cada incremento atraviesa revisión cruzada de pares, pruebas funcionales y no funcionales (incluyendo prueba de carga en `v3` y las dos auditorías externas de seguridad en `v2` y `H6`), verificación (`6.4.9`) y validación con usuarios y RenewPower (`6.4.11`).
+
+*Detalle: [03a-Mapa-Procesos-Caracterizacion](03a-Mapa-Procesos-Caracterizacion.md), [05a-Intro-Gestion-Riesgos](05a-Intro-Gestion-Riesgos.md) y [07c-Proceso-Arquitectura](07c-Proceso-Arquitectura.md).*
+
+---
+
+## 9. Additional plans (Planes adicionales)
+
+Dada la naturaleza del proyecto y el alcance acordado con RenewPower, **no se requieren planes adicionales** fuera de los desarrollados en las secciones 1 a 8 de este PMP. Los aspectos de seguridad de la información, tokenización de pagos (`RNF-11`) y cumplimiento de protección de datos personales en Colombia (**Ley 1581 de 2012**, `RNF-12`) se encuentran integrados directamente en la definición de arquitectura (`07c`), la gestión de riesgos (`05a`) y las dos auditorías de seguridad programadas en los hitos `H3` y `H6`.
+
+---
+
+## Declaración de Brechas Normativas (ISO/IEC/IEEE 16326:2009)
+
+En cumplimiento del rigor normativo exigido para la aplicación de la norma **ISO/IEC/IEEE 16326:2009**, se declaran explícitamente las subcláusulas que no son cubiertas por el proyecto y su justificación técnica y contractual:
+
+#### Tabla 3: Declaración de brechas frente a ISO/IEC/IEEE 16326:2009
+
+| Subcláusula de ISO/IEC/IEEE 16326:2009 | Elemento no cubierto | Justificación en el proyecto RenewPower |
+| :--- | :--- | :--- |
+| **5.4.2 *Process improvement plan*** | Plan de mejora continua de procesos organizacionales | La firma consultora es hipotética y el proyecto responde a una licitación académica acotada a 6 meses, sin ciclo de mejora organizacional continuo posterior. |
+| **5.5.1.4 *Training plan*** | Plan formal de capacitación técnica del equipo de desarrollo | Los 8 perfiles asignados cuentan con experiencia verificada (3 a 8 años). La única brecha técnica del dominio (integración con APIs de inversores, `RSG-01`) se resuelve mediante prueba de concepto en `ACT-02`. La capacitación prevista en la EDT es para usuarios/administradores de RenewPower. |
+| **5.5.3 *Project acquisition and supply plans*** | Plan de compras y adquisición de servicios/infraestructura | La consultora no adquiere servicios externos: RenewPower contrata directamente la nube, la pasarela de pagos, irradiancia, notificaciones y auditorías de seguridad (coherente con la exclusión del proceso `6.1.1` en `03a`). |
+| **5.6.6 *Subcontractor management plans*** | Plan de gestión y control de subcontratistas | El proyecto se ejecuta íntegramente con los 8 integrantes de planta de la consultora sin subcontratación de terceros. |
+| **5.9 *Additional plans*** | Planes complementarios o regulatorios especiales adicionales | No existen requisitos regulatorios o de seguridad adicionales que demanden planes independientes fuera de lo cubierto en arquitectura (`07c`), riesgos (`05a`) y auditorías (`H3` y `H6`). |
