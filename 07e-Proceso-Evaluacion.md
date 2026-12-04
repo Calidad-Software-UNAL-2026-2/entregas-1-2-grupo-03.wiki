@@ -1,7 +1,5 @@
 # Paso 7e — Caracterización del proceso: Evaluación y control del proyecto
 
----
-
 ## 1. Identificación del proceso
 
 - **Nombre del proceso:** Evaluación y control del proyecto — ISO/IEC/IEEE 12207:2017 **6.3.2 *Project assessment and control process*** y CMMI-DEV v1.3 **PMC, Monitorización y Control del Proyecto**.
