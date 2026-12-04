@@ -75,7 +75,7 @@ La ejecución está sujeta a restricciones contractuales y técnicas estrictas: 
 
 Para cumplir el cronograma y el esfuerzo total estimado de **6.364 horas** (**368 PF sin ajustar** / **412 PF ajustados**), el equipo fijo de la consultora se dimensionó en **8 integrantes** (1 Gerente de Proyecto y 7 perfiles técnicos). El proyecto se organiza en una **EDT de 8 elementos** y se entrega en **4 incrementos productivos** (`v1` a `v4`) gobernados por **6 hitos de control (`H1` a `H6`)**, con un presupuesto total de la consultora de **COP 826,8 millones** (incluyendo reserva de contingencia en la línea base de costos y reserva de gestión). Este PMP se revisa al cierre de cada hito y se actualiza bajo control de versiones ante cualquier cambio aprobado de línea base.
 
-*Detalle: [01-Extension-Modelo-Verbal](01-Extension-Modelo-Verbal.md), [04b-Declaracion-Alcance](04b-Declaracion-Alcance.md) y [06b-Presupuesto-Curva-S](06b-Presupuesto-Curva-S.md).*
+*Detalle: [01-Extension-Modelo-Verbal](01-Extension-Modelo-Verbal), [04b-Declaracion-Alcance](04b-Declaracion-Alcance) y [06b-Presupuesto-Curva-S](06b-Presupuesto-Curva-S).*
 
 ---
 
@@ -100,7 +100,7 @@ Para garantizar consistencia terminológica entre la consultora y RenewPower, se
 * **SUS (*System Usability Scale*):** Métrica estandarizada de usabilidad aplicada al cierre de cada incremento con al menos 10 usuarios representativos (`RNF-07`, umbral `> 70`).
 * **Identificadores del repositorio:** `MOD-XX` (módulos), `RF-XX` (requisitos funcionales), `RNF-XX` (requisitos no funcionales), `RI-XX` (requisitos de interfaz externa), `ACT-XX` (actividades de red), `H1`–`H6` (hitos de control) y `RSG-XX` (riesgos identificados).
 
-*Detalle: [02b-Actores](02b-Actores.md), [02e-Requisitos-Interfaz](02e-Requisitos-Interfaz.md) y [04b-Declaracion-Alcance](04b-Declaracion-Alcance.md).*
+*Detalle: [02b-Actores](02b-Actores), [02e-Requisitos-Interfaz](02e-Requisitos-Interfaz) y [04b-Declaracion-Alcance](04b-Declaracion-Alcance).*
 
 ---
 
@@ -112,7 +112,7 @@ La infraestructura técnica se soporta en entornos separados de **desarrollo, pr
 
 La organización del proyecto integra un equipo fijo de **8 profesionales** de planta de la consultora (1 Gerente de Proyecto, 1 Líder Técnico/Arquitecto, 2 Desarrolladores Back-End, 2 Desarrolladores Front-End, 1 Ingeniero QA y 1 Ingeniero DevOps), con dedicaciones balanceadas para que ningún rol supere el `100 %` de capacidad. Las interfaces internas se coordinan semanalmente sobre el tablero de GitHub Projects, mientras que las interfaces externas con RenewPower se rigen por fechas límite contractuales (inicio más tardío `LS` de cada actividad dependiente) para la entrega de cuentas nube, credenciales *sandbox* de APIs, acuerdos con fabricantes y entidades financieras, usuarios de prueba y firmas de actas.
 
-*Detalle: [03a-Mapa-Procesos-Caracterizacion](03a-Mapa-Procesos-Caracterizacion.md), [04b-Declaracion-Alcance](04b-Declaracion-Alcance.md) y [04c-Modelo-Ciclo-Vida](04c-Modelo-Ciclo-Vida.md).*
+*Detalle: [03a-Mapa-Procesos-Caracterizacion](03a-Mapa-Procesos-Caracterizacion), [04b-Declaracion-Alcance](04b-Declaracion-Alcance) y [04c-Modelo-Ciclo-Vida](04c-Modelo-Ciclo-Vida).*
 
 ---
 
@@ -145,7 +145,7 @@ El presupuesto valora las horas de cada rol con base en la *Guía Salarial Tecno
 | Acuerdos firmados con entidades financieras y acceso a su API | `ACT-18` (ruta crítica) | 02-06-2027 |
 | Auditor de seguridad contratado para segunda auditoría | `ACT-21` (ruta crítica) | 29-06-2027 |
 
-*Detalle: [06a-Intro-Estimacion](06a-Intro-Estimacion.md) y [06b-Presupuesto-Curva-S](06b-Presupuesto-Curva-S.md).*
+*Detalle: [06a-Intro-Estimacion](06a-Intro-Estimacion) y [06b-Presupuesto-Curva-S](06b-Presupuesto-Curva-S).*
 
 ---
 
@@ -157,7 +157,7 @@ El **control de cambios de alcance, requisitos, cronograma y presupuesto** opera
 
 La gestión de subcontratistas (`5.6.6`) no aplica por ausencia de subcontratación. El **cierre del proyecto** (`ACT-23`, hito `H6`) formaliza la entrega de manuales de operación, administración y usuario, el cierre de incidencias abiertas, la firma del acta de aceptación final y transferencia a RenewPower, y la documentación de lecciones aprendidas.
 
-*Detalle: [02a-Tailoring-Normativo-Requisitos](02a-Tailoring-Normativo-Requisitos.md), [07c-Proceso-Arquitectura](07c-Proceso-Arquitectura.md) y [07e-Proceso-Evaluacion-Control-Proyecto](07e-Proceso-Evaluacion-Control-Proyecto.md).*
+*Detalle: [02a-Tailoring-Normativo-Requisitos](02a-Tailoring-Normativo-Requisitos), [07c-Proceso-Arquitectura](07c-Proceso-Arquitectura) y [07e-Proceso-Evaluacion-Control-Proyecto](07e-Proceso-Evaluacion-Control-Proyecto).*
 
 ---
 
@@ -171,7 +171,7 @@ La gestión de subcontratistas (`5.6.6`) no aplica por ausencia de subcontrataci
 
 **Documentación para el cliente.** Cada versión lleva notas de versión y capacitación para los administradores de RenewPower (EDT 3.4). En la entrega final (H6) se entregan los manuales de usuario, de operación y de mantenimiento, el informe de la segunda auditoría y el acta de entrega firmada.
 
-*Detalle: [04c-Modelo-Ciclo-Vida](04c-Modelo-Ciclo-Vida.md), [06b-Presupuesto-Curva-S](06b-Presupuesto-Curva-S.md) (criterios de H1 a H6) y [07d-Proceso-Integracion](07d-Proceso-Integracion.md).*
+*Detalle: [04c-Modelo-Ciclo-Vida](04c-Modelo-Ciclo-Vida), [06b-Presupuesto-Curva-S](06b-Presupuesto-Curva-S) (criterios de H1 a H6) y [07d-Proceso-Integracion](07d-Proceso-Integracion).*
 
 ---
 
@@ -182,7 +182,7 @@ La gestión de subcontratistas (`5.6.6`) no aplica por ausencia de subcontrataci
 * **Gestión de configuración, información y decisiones (`5.8.2`, `5.8.4`, `5.8.5`):** Todo código, diagrama de arquitectura, plan y documentación vive bajo control de versiones en GitHub, etiquetando formalmente las líneas base en `H1` (requisitos y arquitectura) y en cada liberación (`v1` a `v4`). Las decisiones técnicas y arquitectónicas críticas (como la selección de arquitectura modular replicada en `ACT-02`) se registran con alternativas y justificación (`6.3.3`). La comunicación interna opera mediante tablero Kanban/Roadmap e Issues trazables por `RF`, `RNF` y `RI`, mientras que los reportes formales hacia RenewPower se canalizan mediante informes de verificación, notas de versión y actas por hito (`6.3.6`).
 * **Medición, revisiones, auditorías y V&V (`5.8.7`, `5.8.8`, `5.8.9`):** El desempeño se mide mediante indicadores de avance de hitos, desviación de cronograma/costo (Curva S), densidad de defectos (`< 1 %` fallas mensuales), tiempos de respuesta (`< 2 s`), disponibilidad (`99,5 %`) y puntajes `SUS > 70` (`6.3.7`). Cada incremento atraviesa revisión cruzada de pares, pruebas funcionales y no funcionales (incluyendo prueba de carga en `v3` y las dos auditorías externas de seguridad en `v2` y `H6`), verificación (`6.4.9`) y validación con usuarios y RenewPower (`6.4.11`).
 
-*Detalle: [03a-Mapa-Procesos-Caracterizacion](03a-Mapa-Procesos-Caracterizacion.md), [05a-Intro-Gestion-Riesgos](05a-Intro-Gestion-Riesgos.md) y [07c-Proceso-Arquitectura](07c-Proceso-Arquitectura.md).*
+*Detalle: [03a-Mapa-Procesos-Caracterizacion](03a-Mapa-Procesos-Caracterizacion), [05a-Intro-Gestion-Riesgos](05a-Intro-Gestion-Riesgos) y [07c-Proceso-Arquitectura](07c-Proceso-Arquitectura).*
 
 ---
 
