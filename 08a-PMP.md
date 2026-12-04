@@ -85,7 +85,7 @@ Este plan se estructura conforme a la norma **ISO/IEC/IEEE 16326:2009** (*System
 
 Como referencias de dominio, costos y cumplimiento normativo se emplean el enunciado de licitación de **RenewPower** (RFP), la *Guía Salarial Tecnología Colombia 2025* de Michael Page (págs. 11–13) junto con el factor prestacional colombiano (`51,85 %`) para el cálculo de tarifas por rol, y la **Ley 1581 de 2012** de protección de datos personales en Colombia (`RNF-12`).
 
-*Detalle: [02a-Tailoring-Normativo-Requisitos](02a-Tailoring-Normativo-Requisitos.md), [03a-Mapa-Procesos-Caracterizacion](03a-Mapa-Procesos-Caracterizacion.md), [04a-Tailoring-Normativo-Planificacion-Proyecto](04a-Tailoring-Normativo-Planificacion-Proyecto.md) y [07a-Aplicacion-Normativa](07a-Aplicacion-Normativa.md).*
+*Detalle: [02a-Tailoring-Normativo-Requisitos](02a-Tailoring-Normativo-Requisitos), [03a-Mapa-Procesos-Caracterizacion](03a-Mapa-Procesos-Caracterizacion), [04a-Tailoring-Normativo-Planificacion-Proyecto](04a-Tailoring-Normativo-Planificacion-Proyecto) y [07a-Aplicacion-Normativa](07a-Aplicacion-Normativa).*
 
 ---
 
