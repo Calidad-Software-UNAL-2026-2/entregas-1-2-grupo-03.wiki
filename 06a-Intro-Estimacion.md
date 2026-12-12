@@ -136,7 +136,7 @@ El detalle completo está en la hoja de cálculo adjunta.
 - **Fórmulas:** la complejidad, los PF, el VAF, el esfuerzo, TE, σ, la holgura, las tarifas, el costo de cada actividad (horas × tarifas de la hoja "Tarifas") y los totales.
 - **Valores que calcula el script generador:** O, M, P, ES, EF, LS, LF y la curva S.
 
-[Estimacion-Paso6-RenewPower.xlsx](https://raw.githubusercontent.com/wiki/Calidad-Software-UNAL-2026-2/entrega1-grupo-03/Estimacion-Paso6-RenewPower.xlsx)
+[Estimacion-Paso6-RenewPower.xlsx](https://raw.githubusercontent.com/wiki/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-03/Estimacion-Paso6-RenewPower.xlsx)
 
 ### FPA (IFPUG)
 
@@ -200,29 +200,30 @@ La columna de construcción es el 85 % del esfuerzo FPA, porque el 10 % va a la 
   - Con siete técnicos, el cálculo ideal da 38,3, y la red real, con sus dependencias, da 40,6 (15-03-2027).
 
   Por eso el equipo es de **8 personas: un gerente de proyecto y 7 técnicos** (líder técnico, dos back end, dos front end, DevOps y QA).
-- **Qué cambia en otros pasos.** La decisión modifica la restricción de gestión de 04b ("equipo fijo de cinco integrantes"), la mención del equipo en 04c y los recursos de 03a. El proceso 6.2.4, Gestión de recursos humanos, sigue excluido: el personal es de planta de la consultora y se asigna al proyecto, no se recluta para él.
+- **Qué cambia en otros pasos.** La decisión modificó la restricción de gestión de 04b (antes "equipo fijo de cinco integrantes"), la mención del equipo en 04c y los recursos de 03a; las tres páginas ya dicen ocho personas. El proceso 6.2.4, Gestión de recursos humanos, sigue excluido: el personal es de planta de la consultora y se asigna al proyecto, no se recluta para él.
 
 ### Planning Poker
 
-> **PENDIENTE de la sesión** (fecha por acordar, antes del 31-10). El procedimiento se fija antes, para que el resultado no parezca ajustado al FPA.
+> **Sesión hecha el 12-12-2026, híbrida, con los cinco integrantes.** Estaba planeada antes del 31-10 y se hizo después; se declara el desfase. El procedimiento de abajo quedó fijado en esta página desde el 26-10, antes de votar, para que el resultado no pareciera ajustado al FPA, y se aplicó tal como estaba.
 
-- **Procedimiento:** el del material del curso. Se usa la escala Fibonacci modificada (1, 2, 3, 5, 8, 13, 20, 40, 100), las cartas se revelan a la vez, no se promedian y se juegan como máximo tres rondas.
-- **Quién vota:** los cinco integrantes, como equipo técnico; cada uno asume un perfil: líder técnico, back end, front end, DevOps o QA. El Product Owner es RenewPower. Sus dudas se resuelven con los criterios de aceptación del registro de requisitos, y no vota.
-- **Sin anclaje:** en la sesión no se muestran las cifras del FPA.
+- **Procedimiento:** el del material del curso. Se usa la escala Fibonacci modificada (1, 2, 3, 5, 8, 13, 20, 40, 100), las cartas se revelan a la vez, no se promedian y se juegan como máximo tres rondas. Regla de cierre: si en la tercera ronda no hay unanimidad, gana la carta más votada y, si hay empate, la mayor; si una historia pasa de seis minutos, la regla se aplica a la última ronda.
+- **Quién vota:** los cinco integrantes del grupo, en representación de los siete técnicos de la consultora (SP 3.2): Juan José (líder técnico), Nicolás (back end y facilitador), Estefa (front end), Angélica (QA) y Jacobo (DevOps). El Product Owner es RenewPower. Sus dudas se resuelven con los criterios de aceptación del registro de requisitos, y no vota; lo que los criterios no resolvieron quedó anotado como supuesto en la hoja.
 - **Historias de referencia:** RF-08, iniciar sesión (2 puntos), y RF-18, crear una orden de compra (5 puntos). El material pide historias ya terminadas y no las hay, así que se adoptan las mejor entendidas y se declara esa adaptación.
 - **Velocidad:** no hay historial. Se pronostica planificando una iteración de dos semanas (04c): el equipo elige las historias que cree que cabrían con los 7 técnicos, y la suma de sus puntos es la velocidad pronosticada. No se usa una tasa fija de horas por punto, porque el material del curso lo desaconseja (tabla 13).
 - **Comparación con el FPA:**
   - El Planning Poker da sus semanas de construcción como el total de puntos dividido entre la velocidad, por dos semanas.
   - Esas semanas se comparan con las de construcción de la red, que son los incrementos 1 a 4 sin validaciones.
   - Si difieren más de un 20 %, se revisan las tres historias más dispersas. Ninguna técnica se ajusta para que coincida con la otra.
-- **Evidencia:** la fecha, los participantes, los votos por ronda y por persona y la dispersión, en la hoja "Planning Poker".
+- **Resultado:** 232 puntos en 41 historias (39 votadas y las 2 de referencia). 4 cerraron en la primera ronda, 28 en la segunda y 7 en la tercera. Cuatro se cerraron por la regla y no por unanimidad: RF-10, RF-12 y RF-22 por mayoría de 4 a 1 en la tercera ronda, y RF-26 en la segunda ronda, por la carta más votada (20, con 3 de 5 votos), al pasar de seis minutos. En la iteración 1 cupieron RF-07, RF-08, RF-40, RF-09 y RF-10, así que la velocidad pronosticada es de 28 puntos: 232 / 28 = 8,29 iteraciones de dos semanas, unas 16,6 semanas de construcción.
+- **Comparación con el FPA:** la red da 16,3 semanas de construcción (81,5 días hábiles de los incrementos 1 a 4, sin validaciones ni auditorías). La diferencia es de +1,8 %, dentro del umbral del 20 %, así que no se revisan historias. Esta comparación es la conciliación de PP SP 3.2.
+- **Evidencia:** la fecha, los participantes, los votos por ronda y por persona, la dispersión, la regla de cierre de cada historia y los supuestos, en la hoja "Planning Poker".
 
 ### Resumen de resultados
 
 | Técnica | Resultado | Observaciones |
 |---|---|---|
-| FPA | 412 PF → 4.944 h (30,9 meses-persona), con un rango de 4.120 a 6.180 h | IFPUG con VAF 1,12 y 12 h/PF (diap. 53). Con gestión, operación y cierre, 6.364 h. El tamaño obliga a un equipo de 8 (SP 3.2) |
-| Planning Poker | PENDIENTE: total de puntos, velocidad e iteraciones | Se compara con el FPA en semanas de construcción, sin convertir PF en puntos |
+| FPA | 412 PF → 4.944 h (30,9 meses-persona), con un rango de 4.120 a 6.180 h | IFPUG con VAF 1,12 y 12 h/PF (diap. 53). Con gestión, operación y cierre, 6.364 h. El tamaño obliga a un equipo de 8: gerente y 7 técnicos (SP 3.2) |
+| Planning Poker | 232 puntos; velocidad de 28 puntos por iteración → 8,29 iteraciones, 16,6 semanas de construcción | Frente a 16,3 semanas de la red PERT: +1,8 %, dentro del ±20 %. Sin convertir PF en puntos |
 
 ---
 

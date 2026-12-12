@@ -18,7 +18,7 @@ La tarifa de cada rol es su salario básico mensual promedio de la *Guía Salari
 **Factor prestacional: 51,85 %.** Se compone de prima (8,33 %), cesantías (8,33 %), intereses sobre cesantías (1 %), vacaciones (4,17 %), pensión (12 %), salud (8,5 %), ARL de riesgo I (0,522 %), caja de compensación (4 %), ICBF (3 %) y SENA (2 %). La base legal de cada uno está en la hoja "Tarifas". No se aplica la exoneración del artículo 114-1 del Estatuto Tributario, así que es una estimación conservadora.
 
 **Supuestos:**
-- Las tarifas están en pesos de 2025, sin indexar a 2027. El ajuste por IPC, si lo hay, se pacta en el contrato (Paso 8).
+- Las tarifas están en pesos de 2025, sin indexar a 2027. El contrato (Paso 8) es de precio fijo sin ajuste por IPC, así que ese riesgo lo asume la consultora con la reserva de gestión.
 - Cada persona es de planta de la consultora y se carga al proyecto solo por las horas asignadas en la red. Cuando no tiene actividad asignada, la consultora la reasigna a otros proyectos.
 
 ## Costo por elemento de la EDT
@@ -40,10 +40,12 @@ La tarifa de cada rol es su salario básico mensual promedio de la *Guía Salari
 
 | Concepto | Valor | Justificación |
 |---|---|---|
-| Reserva de contingencia | **PENDIENTE** del registro de riesgos | Cubre los riesgos **identificados** en el [Paso 5](05a-Intro-Gestion-Riesgos), costeados con las mismas tarifas. Cada riesgo con plan de contingencia aporta su probabilidad por el costo del plan, y cada riesgo aceptado, su probabilidad por el costo de su impacto. Las acciones de mitigación tienen un costo seguro, así que no van aquí: se agregan como actividades de la línea base. Forma parte de la línea base y la usa el gerente cuando un riesgo identificado se materializa. |
-| **(2) Línea base de costos** | 826.811.663 + contingencia | Estimaciones de las actividades más la reserva de contingencia. Contra esta línea base se mide el avance en el Paso 7 (6.3.2). |
-| Reserva de gestión | **10 % de la línea base**: hoy, COP 82.681.166 | Cubre lo **no identificado**: trabajo que ningún riesgo del registro anticipa, como cambios regulatorios o errores de estimación que nadie ve hoy. **Va fuera de la línea base.** La administra la dirección de la consultora, no el gerente. Si el contrato (Paso 8) es de precio fijo, queda dentro del precio y RenewPower no la autoriza. Los cambios de alcance no se pagan con ella, sino por el control de cambios. La desviación de la productividad hacia 15 h/PF es una incertidumbre ya identificada, así que se propone al Paso 5 como riesgo de estimación, para que entre en la contingencia. |
-| **(3) Presupuesto total** | **COP 909.492.829** + contingencia × 1,1 | Línea base más reserva de gestión. |
+| Reserva de contingencia | **COP 130.600.000** | Es la suma de los VME de los 12 riesgos **identificados** en el [Paso 5](05a-Intro-Gestion-Riesgos) (tabla de VME de 05a e issues `[RSG-01]` a `[RSG-12]`): cada riesgo aporta su probabilidad por su pérdida estimada. El detalle está en la hoja "Presupuesto". Las acciones de mitigación tienen un costo seguro, así que no van aquí: se agregan como actividades de la línea base. Forma parte de la línea base y la usa el gerente cuando un riesgo identificado se materializa. |
+| **(2) Línea base de costos** | **COP 957.411.663** (826.811.663 + 130.600.000) | Estimaciones de las actividades más la reserva de contingencia. Contra esta línea base se mide el avance en el Paso 7 (6.3.2). |
+| Reserva de gestión | **10 % de la línea base**: COP 95.741.166 | Cubre lo **no identificado**: trabajo que ningún riesgo del registro anticipa, como cambios regulatorios o errores de estimación que nadie ve hoy. **Va fuera de la línea base.** La administra la dirección de la consultora, no el gerente. Si el contrato (Paso 8) es de precio fijo, queda dentro del precio y RenewPower no la autoriza. Los cambios de alcance no se pagan con ella, sino por el control de cambios. La desviación de la productividad hacia 15 h/PF es una incertidumbre ya identificada, pero el registro del Paso 5 no la incluye como riesgo, así que hoy la cubre esta reserva. |
+| **(3) Presupuesto total** | **COP 1.053.152.829** | Línea base más reserva de gestión. Es el costo total que asume la consultora. La reserva de gestión también cubre la garantía correctiva de 3 meses del contrato (Art. 11), que no tiene horas en la EDT porque solo se activa si aparece un defecto. |
+| Utilidad de la consultora | **10 % del presupuesto total**: COP 105.315.283 | Es el honorario de la consultora, separado del costo, como lo pide la clase de acuerdos (diap. 33). No es una reserva: es el margen de la oferta. |
+| **(4) Precio de la oferta** | **COP 1.158.468.112**, sin impuestos | Presupuesto total más utilidad. Es el valor del contrato ([08b](08b-Contrato), Art. 7). |
 
 **Si se consume la reserva de cronograma** (3,8 días hábiles), el gerente y la operación siguen corriendo, y eso cuesta unos COP 1,5 millones por día hábil. Si el retraso viene de un riesgo identificado, se paga con la contingencia; si no, con la reserva de gestión. La EDT 8 dura hasta la entrega final: si la entrega llega antes de la semana 26, ahí cierra la operación de la consultora y RenewPower recibe la plataforma.
 
@@ -51,13 +53,13 @@ La tarifa de cada rol es su salario básico mensual promedio de la *Guía Salari
 
 Es el costo acumulado planeado por semana calendario. Cada actividad reparte su costo por igual entre sus días hábiles, desde su inicio más temprano (ES) hasta su fin más temprano (EF). Muestra tres curvas, nombradas como lo hace el PMI: (1) las estimaciones de costo de las actividades, (2) la línea base de costos, que incluye la reserva de contingencia, y (3) el presupuesto total, que suma la reserva de gestión.
 
-![Curva S del proyecto RenewPower](https://raw.githubusercontent.com/wiki/Calidad-Software-UNAL-2026-2/entrega1-grupo-03/img/06-curva-s.png)
+![Curva S del proyecto RenewPower](https://raw.githubusercontent.com/wiki/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-03/img/06-curva-s.png)
 
 | Semana | 1 | 3 | 5 | 7 | 9 (v1) | 11 | 13 | 15 (v2) | 17 | 20 (v3) | 22 | 24 (v4) | 26 (entrega) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Acumulado (millones COP) | 31,6 | 95,1 | 176,6 | 258,2 | 323,8 | 380,8 | 461,1 | 510,3 | 580,9 | 674,6 | 745,2 | 806,2 | 826,8 |
 
-La pendiente es casi constante mientras el equipo técnico construye. Se aplana un poco en cada semana de validación, porque solo trabajan QA, DevOps y dos desarrolladores mientras RenewPower acepta, y otra vez al final, con la aceptación, la segunda auditoría y la transferencia. Al cerrar la semana 9, con la v1 aceptada, se ha ejecutado el 39 % del costo.
+La pendiente es casi constante mientras el equipo técnico construye. Se aplana un poco en cada semana de validación, porque solo trabajan QA, DevOps y dos desarrolladores mientras RenewPower acepta, y otra vez al final, con la aceptación, la segunda auditoría y la transferencia. Al cerrar la semana 9, con la v1 aceptada, se ha ejecutado el 39 % del costo de las actividades. La línea base reparte la contingencia en proporción al avance (termina en COP 957,4 millones) y el presupuesto total se dibuja como techo, en COP 1.053,2 millones.
 
 ---
 
