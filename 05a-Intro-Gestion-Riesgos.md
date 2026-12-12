@@ -43,7 +43,7 @@ Norma citada en inglés desde `ISO-IEC-IEEE-12207-2017.txt`. Las traducciones en
 | 6.3.4.3 d) 1) | «Identify recommended alternatives for risk treatment.» | **Se aplica** | Se evalúan evitar, transferir, mitigar y aceptar antes de seleccionar una estrategia. |
 | 6.3.4.3 d) 2) | «Implement risk treatment alternatives for which the stakeholders determine that actions should be taken to make a risk acceptable.» | **Se aplica** | Las acciones aprobadas pasan a issues de actividad o se añaden al Plan y al presupuesto. |
 | 6.3.4.3 d) 3) | «When the stakeholders accept a risk that does not meet its threshold, consider it a high priority and monitor it continually to determine if future risk treatment actions are necessary or if its priority has changed.» | **Se aplica** | RSG-12 adopta un riesgo externo con monitoreo continuo y escalamiento a RenewPower. |
-| 6.3.4.3 e) 1) | «Continually monitor risks and the risk management context for changes and evaluate the risks when their state changes.» | **Se aplica** | Se revisan semanalmente y al cierre de cada incremento. |
+| 6.3.4.3 e) 1) | «Continually monitor risks and the risk management context for changes and evaluate the risks when their state has changed.» | **Se aplica** | Se revisan semanalmente y al cierre de cada incremento. |
 
 La 12207 establece en 6.3.4.3 c) 4) que el tratamiento puede «eliminating the risk, reducing its likelihood of occurrence or severity of consequence, or accepting the risk». La rúbrica del proyecto usa además «transferir». Esta estrategia no aparece como término propio de la 12207, por lo que se documenta como adaptación: el equipo transfiere responsabilidad económica o contractual a RenewPower o a un tercero sin desplazar su obligación de supervisión.
 

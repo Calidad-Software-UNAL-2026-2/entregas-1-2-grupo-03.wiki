@@ -20,7 +20,7 @@
 | ---- | ----------- |
 | Tiempo | Duración de seis meses (§3), con la primera liberación a producción antes del final del segundo mes para que la captación de usuarios empiece pronto. |
 | Tecnológica | React en el frontend, Node.js en el backend y base de datos NoSQL (§3). |
-| Gestión | Enfoque ágil con entregas incrementales (§3); equipo fijo de cinco integrantes. |
+| Gestión | Enfoque ágil con entregas incrementales (§3); equipo fijo de ocho personas de planta de la consultora: un gerente y siete técnicos (el tamaño lo fija el Paso 6, `06a` SP 3.2). |
 | Calidad | Los umbrales del enunciado son compromisos contractuales: < 2 s en acciones críticas, 99,5 % de disponibilidad, WCAG, TLS con auditorías trimestrales (dos dentro del proyecto), SUS > 70 y < 1 % de fallas mensuales (§5, §6). |
 | Integración | Primera versión limitada a dos fabricantes de inversores con API pública documentada; los demás, por carga de archivo (RI-02, decisión del equipo). |
 | Legal | Operación en Colombia: datos personales según la Ley 1581 de 2012 (RNF-12) y datos de pago tokenizados por la pasarela (RNF-11). Supuesto de localización en [02b](02b-Actores). |
