@@ -50,7 +50,7 @@ El proyecto se mira desde el lugar de la consultora que responde a la licitació
 |---|---|
 | 6.1.1 Adquisición | La consultora no adquiere productos ni servicios para el proyecto. RenewPower contrata la nube, la pasarela de pagos, los servicios de irradiancia y notificaciones, el auditor de seguridad y los acuerdos con fabricantes y entidades financieras; la consultora le recomienda proveedores (6.3.3) y los integra. Las herramientas de prueba de la consultora son de uso libre. Queda como obligación del cliente en `04b` y en el contrato. |
 | 6.2.1 Gestión del modelo de ciclo de vida, 6.2.3 Gestión del portafolio, 6.2.5 Gestión de la calidad, 6.2.6 Gestión del conocimiento | Gobiernan a la organización a lo largo de muchos proyectos (sus modelos, su portafolio, su política de calidad, su conocimiento). Este proyecto adapta un modelo ya conocido (Paso 4) y asegura su calidad con 6.3.8. |
-| 6.2.4 Gestión de recursos humanos | El equipo es fijo (cinco integrantes); la asignación de personas a tareas se hace dentro de 6.3.1. |
+| 6.2.4 Gestión de recursos humanos | El equipo es fijo: ocho personas de planta de la consultora (el tamaño lo fija el Paso 6, `06a` SP 3.2), que se asignan al proyecto y no se reclutan para él; la asignación de personas a tareas se hace dentro de 6.3.1. |
 | 6.4.1 Análisis del negocio o de la misión | Lo hizo el cliente al redactar la solicitud (contexto, objetivos y metas del enunciado). La consultora toma ese resultado como entrada de 6.4.2 (`02c`). |
 | 6.4.6 Análisis del sistema | El proyecto sí tiene análisis cuantitativos, pero cada uno está atado a una decisión de otro proceso y no amerita uno propio. La capacidad para RNF-05 y el presupuesto de indisponibilidad de RNF-03 se analizan en 6.4.4 con la prueba de concepto. La calibración del umbral de bajo rendimiento (20 % durante tres horas) se revisa en 6.4.11 con los datos de las instalaciones piloto. |
 | 6.4.14 Disposición | No hay un sistema anterior que retirar. |
@@ -70,7 +70,7 @@ Cada proceso sigue el molde de la plantilla (Tipo, Justificación, Entradas, Act
 - **Entradas:** solicitud del cliente (enunciado de RenewPower), capacidades y experiencia del equipo, estimación de costo y plazo (Paso 6).
 - **Actividades:** prepararse para el suministro (analizar la solicitud y decidir si se responde); responder a la solicitud con la propuesta (este PMP) y defenderla en la entrevista de licitación; establecer y mantener el acuerdo (contrato con alcance, entregables por incremento y penalizaciones); ejecutar el acuerdo; entregar cada incremento con su acta de aceptación.
 - **Salidas:** propuesta (PMP), contrato firmado ([08b-Contrato](08b-Contrato)), actas de entrega de cada incremento, producto final entregado.
-- **Recursos:** los cinco integrantes, la estructura de contrato vista en clase, representante de RenewPower como contraparte.
+- **Recursos:** el equipo de la consultora (ocho personas, `06a`), la estructura de contrato vista en clase, representante de RenewPower como contraparte.
 
 ### Proceso: Planificación del proyecto (6.3.1)
 
