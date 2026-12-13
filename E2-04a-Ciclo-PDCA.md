@@ -62,7 +62,7 @@ Las dos causas se agrupan en una sola hipótesis: **el control de cambios de las
 | Regla del *pipeline*: una falla E2E que se repite 2 veces se abre como issue `defecto:interfaz` y no se relanza | QA | Semana 18 |
 | Actualizar el simulador de ACT-16 para que genere lecturas con los formatos vigentes de los dos fabricantes | Desarrollador back end | Semana 19 |
 
-- **Valor del KPI que se espera alcanzar:** valor diario ≥ 95 % todos los días desde la semana 19 (salir de la alerta) y ≥ 98 % en la semana 20 (meta).
+- **Valor del KPI que se espera alcanzar:** valor diario ≥ 95 % todos los días desde la semana 19 (salir de la alerta) y ≥ 98 % cada día de la semana 20 (meta).
 
 ## 2. Hacer
 
