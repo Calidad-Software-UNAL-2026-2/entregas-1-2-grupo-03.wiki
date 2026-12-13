@@ -8,7 +8,7 @@
 | :--- | :--- |
 | **Nombre del proyecto** | Plataforma Web de Evaluación, Financiamiento, Compra y Seguimiento Solar — **RenewPower** |
 | **Identificador del documento** | `PMP-RP-2026-v2.1` (Plan de calidad y mejora continua, Entrega 2) |
-| **Fecha de emisión** | 12 de diciembre de 2026 |
+| **Fecha de emisión** | 13 de diciembre de 2026 |
 | **Organización emisora** | Equipo Consultor — Grupo 03 (Calidad de Software, UNAL Medellín) |
 | **Norma de referencia** | ISO/IEC/IEEE 16326:2009 (Cláusula 5 y Figura 1) |
 
@@ -38,7 +38,9 @@ El presente PMP se gestiona como un documento vivo durante todo el ciclo de vida
 | `v1.0` | 07-11-2026 | Todas las secciones | Incorporación de observaciones de revisión cruzada y consolidación de línea base de oferta. | Equipo Grupo 03 |
 | `v1.1` | 12-12-2026 | §1, §5, §6, §8 | Reserva de contingencia cerrada con los VME del Paso 5 (COP 130,6 millones), presupuesto total actualizado a COP 1.053,2 millones y precio de la oferta de COP 1.158,5 millones (utilidad del 10 %); enlaces a las páginas del Paso 7 corregidos; §8 alineado con la selección de procesos de 07a. | Nicolás |
 | `v2.0` | 12-12-2026 | Portada, §2, §3, §6, §8, Tabla 3 | Entrega 2: plan de calidad del producto (6 características y 14 medidas ISO/IEC 25023; los 12 RNF llegan a una medida de producto o de calidad en uso), calidad en uso (ISO/IEC 25022), KPI de los 3 procesos críticos con meta y umbral, ciclo PDCA sobre Integración y prácticas de mejora continua. | Equipo Grupo 03 |
-| `v2.1` | 12-12-2026 | §4, §5, §6, Tabla 3, Tabla 4 | Estandarización del ciclo PDCA (fase *Actuar*): la revisión semanal incluye los *changelog* de los proveedores. Tabla 4 de correspondencia con la Figura 1 de 16326; §4 alineado con la Tabla 3 sobre 5.4.2 y con las dos auditorías; subcláusulas de la Tabla 3 corregidas. | Estefanya |
+| `v2.1` | 13-12-2026 | §4, §5, §6, Tabla 3, Tabla 4 | Estandarización del ciclo PDCA (fase *Actuar*): la revisión semanal incluye los *changelog* de los proveedores. Tabla 4 de correspondencia con la Figura 1 de 16326; §4 alineado con la Tabla 3 sobre 5.4.2 y con las dos auditorías; subcláusulas de la Tabla 3 corregidas. | Estefanya |
+
+*Las versiones v0.1 a v1.0 se trabajaron fuera del repositorio, antes de la fecha prevista para la Entrega 1 (8-11-2026); el PMP se publicó en la wiki el 04-12-2026 a partir de la v1.0.*
 
 ---
 
