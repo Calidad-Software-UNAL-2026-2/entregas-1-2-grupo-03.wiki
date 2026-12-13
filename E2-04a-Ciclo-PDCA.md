@@ -81,7 +81,7 @@ Desviaciones: el *sandbox* de la pasarela limita las llamadas nocturnas, así qu
 
 ## 4. Actuar
 
-La mejora es **suficiente para la causa raíz analizada** (cambios de formato no detectados), así que se estandariza:
+La mejora es **parcial**: el KPI salió de la alerta, pero no alcanzó la meta del 98 %. Como la causa raíz analizada (cambios de formato no detectados) sí quedó controlada, se estandariza:
 
 | Artefacto | Cambio que se estandariza |
 |---|---|
