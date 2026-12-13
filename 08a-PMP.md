@@ -37,7 +37,7 @@ El presente PMP se gestiona como un documento vivo durante todo el ciclo de vida
 | `v0.9` | 06-11-2026 | §5, §6, §7, §8, §9 | Integración de subsecciones de planificación, control, entrega y procesos de soporte. | Equipo Grupo 03 |
 | `v1.0` | 07-11-2026 | Todas las secciones | Incorporación de observaciones de revisión cruzada y consolidación de línea base de oferta. | Equipo Grupo 03 |
 | `v1.1` | 12-12-2026 | §1, §5, §6, §8 | Reserva de contingencia cerrada con los VME del Paso 5 (COP 130,6 millones), presupuesto total actualizado a COP 1.053,2 millones y precio de la oferta de COP 1.158,5 millones (utilidad del 10 %); enlaces a las páginas del Paso 7 corregidos; §8 alineado con la selección de procesos de 07a. | Nicolás |
-| `v2.0` | 14-12-2026 | Portada, §2, §3, §6, §8, Tabla 3 | Entrega 2: plan de calidad del producto (6 características y 14 medidas ISO/IEC 25023; los 12 RNF llegan a una medida de producto o de calidad en uso), calidad en uso (ISO/IEC 25022), KPI de los 3 procesos críticos con meta y umbral, ciclo PDCA sobre Integración y prácticas de mejora continua. | Equipo Grupo 03 |
+| `v2.0` | 12-12-2026 | Portada, §2, §3, §6, §8, Tabla 3 | Entrega 2: plan de calidad del producto (6 características y 14 medidas ISO/IEC 25023; los 12 RNF llegan a una medida de producto o de calidad en uso), calidad en uso (ISO/IEC 25022), KPI de los 3 procesos críticos con meta y umbral, ciclo PDCA sobre Integración y prácticas de mejora continua. | Equipo Grupo 03 |
 
 ---
 

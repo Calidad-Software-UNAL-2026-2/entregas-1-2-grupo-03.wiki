@@ -111,7 +111,7 @@ La clase usa P × I con una escala numérica. Para este proyecto se adapta a 3 �
 | 6-8 | Alto | Tratar activamente y revisar semanalmente. |
 | 9 | Crítico | Escalar al gerente y a RenewPower; ejecutar mitigación y contingencia. |
 
-Se usa el VME = probabilidad × pérdida estimada en COP. La suma de los VME es la reserva de contingencia inicial que Nicolás debe incorporar al presupuesto del Paso 6.
+Se usa el VME = probabilidad × pérdida estimada en COP. La suma de los VME es la reserva de contingencia inicial, que el presupuesto del Paso 6 incorpora ([06b](06b-Presupuesto-Curva-S)).
 
 | Riesgo | Probabilidad | Pérdida estimada | VME |
 |---|---:|---:|---:|
