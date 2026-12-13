@@ -7,8 +7,8 @@
 | Campo | Detalle |
 | :--- | :--- |
 | **Nombre del proyecto** | Plataforma Web de Evaluación, Financiamiento, Compra y Seguimiento Solar — **RenewPower** |
-| **Identificador del documento** | `PMP-RP-2026-v2.0` (Plan de calidad y mejora continua, Entrega 2) |
-| **Fecha de emisión** | 14 de diciembre de 2026 |
+| **Identificador del documento** | `PMP-RP-2026-v2.1` (Plan de calidad y mejora continua, Entrega 2) |
+| **Fecha de emisión** | 12 de diciembre de 2026 |
 | **Organización emisora** | Equipo Consultor — Grupo 03 (Calidad de Software, UNAL Medellín) |
 | **Norma de referencia** | ISO/IEC/IEEE 16326:2009 (Cláusula 5 y Figura 1) |
 
@@ -38,6 +38,7 @@ El presente PMP se gestiona como un documento vivo durante todo el ciclo de vida
 | `v1.0` | 07-11-2026 | Todas las secciones | Incorporación de observaciones de revisión cruzada y consolidación de línea base de oferta. | Equipo Grupo 03 |
 | `v1.1` | 12-12-2026 | §1, §5, §6, §8 | Reserva de contingencia cerrada con los VME del Paso 5 (COP 130,6 millones), presupuesto total actualizado a COP 1.053,2 millones y precio de la oferta de COP 1.158,5 millones (utilidad del 10 %); enlaces a las páginas del Paso 7 corregidos; §8 alineado con la selección de procesos de 07a. | Nicolás |
 | `v2.0` | 12-12-2026 | Portada, §2, §3, §6, §8, Tabla 3 | Entrega 2: plan de calidad del producto (6 características y 14 medidas ISO/IEC 25023; los 12 RNF llegan a una medida de producto o de calidad en uso), calidad en uso (ISO/IEC 25022), KPI de los 3 procesos críticos con meta y umbral, ciclo PDCA sobre Integración y prácticas de mejora continua. | Equipo Grupo 03 |
+| `v2.1` | 12-12-2026 | §4, §5, §6, Tabla 3, Tabla 4 | Estandarización del ciclo PDCA (fase *Actuar*): la revisión semanal incluye los *changelog* de los proveedores. Tabla 4 de correspondencia con la Figura 1 de 16326; §4 alineado con la Tabla 3 sobre 5.4.2 y con las dos auditorías; subcláusulas de la Tabla 3 corregidas. | Estefanya |
 
 ---
 
@@ -66,6 +67,7 @@ Este documento constituye el **Plan de Gestión del Proyecto (PMP)** presentado 
 * Tabla 1: Hitos principales y criterios de logro (`H1` a `H6`)
 * Tabla 2: Compromisos y dependencias externas a cargo de RenewPower
 * Tabla 3: Declaración de brechas frente a ISO/IEC/IEEE 16326:2009
+* Tabla 4: Correspondencia de la Figura 1 de ISO/IEC/IEEE 16326:2009 con este PMP
 
 ---
 
@@ -111,9 +113,9 @@ Para garantizar consistencia terminológica entre la consultora y RenewPower, se
 
 ## 4. Project context (Contexto del proyecto)
 
-El proyecto sigue un **modelo de ciclo de vida incremental** compuesto por una fase de inicio (semanas 1 a 3), **cuatro incrementos sucesivos** (`v1` Explorar y registrarse con 14 RF; `v2` Comprar e instalar con 12 RF; `v3` Seguir y alertar con 9 RF; y `v4` Financiar y asesorar con 6 RF), operación técnica continua desde `v1` hasta el cierre, y una etapa de validación y transferencia final en la semana 26. El marco de procesos adopta 21 procesos de ISO/IEC/IEEE 12207:2017 (5 estratégicos, 5 de apoyo y 11 clave), excluyendo formalmente el proceso `6.1.1 Adquisición` porque RenewPower contrata directamente todos los servicios e infraestructura externos. No se implementa un plan de mejora continua de procesos organizacionales (`5.4.2`) dado el alcance acotado de una única entrega académica.
+El proyecto sigue un **modelo de ciclo de vida incremental** compuesto por una fase de inicio (semanas 1 a 3), **cuatro incrementos sucesivos** (`v1` Explorar y registrarse con 14 RF; `v2` Comprar e instalar con 12 RF; `v3` Seguir y alertar con 9 RF; y `v4` Financiar y asesorar con 6 RF), operación técnica continua desde `v1` hasta el cierre, y una etapa de validación y transferencia final en la semana 26. El marco de procesos adopta 21 procesos de ISO/IEC/IEEE 12207:2017 (5 estratégicos, 5 de apoyo y 11 clave), excluyendo formalmente el proceso `6.1.1 Adquisición` porque RenewPower contrata directamente todos los servicios e infraestructura externos. La mejora de procesos (`5.4.2`) se cubre a nivel de proyecto desde la v2.0 (KPI y PDCA, §6); la mejora a nivel de la organización es una brecha declarada (Tabla 3).
 
-La infraestructura técnica se soporta en entornos separados de **desarrollo, pruebas y producción** aprovisionados en la nube de RenewPower y automatizados mediante un *pipeline* de integración y despliegue continuo (`ACT-03`), utilizando GitHub (repositorios, Issues, Projects/Roadmap y Wiki) como entorno de gestión y React, Node.js y NoSQL como pila tecnológica. La **aceptación del producto** exige superar la verificación interna y la validación con el cliente dentro de una ventana de **3 días hábiles** por hito, alcanzando `SUS > 70` (con `≥ 10` usuarios), cero defectos críticos abiertos, cumplimiento de los umbrales de RNF y, en `v2` y `H6`, los informes de las dos auditorías de seguridad trimestrales sin hallazgos críticos.
+La infraestructura técnica se soporta en entornos separados de **desarrollo, pruebas y producción** aprovisionados en la nube de RenewPower y automatizados mediante un *pipeline* de integración y despliegue continuo (`ACT-03`), utilizando GitHub (repositorios, Issues, Projects/Roadmap y Wiki) como entorno de gestión y React, Node.js y NoSQL como pila tecnológica. La **aceptación del producto** exige superar la verificación interna y la validación con el cliente dentro de una ventana de **3 días hábiles** por hito, alcanzando `SUS > 70` (con `≥ 10` usuarios), cero defectos críticos abiertos, cumplimiento de los umbrales de RNF y, en `v2` y `H6`, los informes de las dos auditorías de seguridad (`ACT-12` y `ACT-21`) sin hallazgos críticos.
 
 La organización del proyecto integra un equipo fijo de **8 profesionales** de planta de la consultora (1 Gerente de Proyecto, 1 Líder Técnico/Arquitecto, 2 Desarrolladores Back-End, 2 Desarrolladores Front-End, 1 Ingeniero QA y 1 Ingeniero DevOps), con dedicaciones balanceadas para que ningún rol supere el `100 %` de capacidad. Las interfaces internas se coordinan semanalmente sobre el tablero de GitHub Projects, mientras que las interfaces externas con RenewPower se rigen por fechas límite contractuales (inicio más tardío `LS` de cada actividad dependiente) para la entrega de cuentas nube, credenciales *sandbox* de APIs, acuerdos con fabricantes y entidades financieras, usuarios de prueba y firmas de actas.
 
@@ -138,7 +140,7 @@ El cronograma se modela mediante una red **PERT-CPM** de **23 actividades discre
 | **H5 — `v4` aceptada y liberada** | 29-06-2027 (S24) | Criterios de H2 sobre `v4` (6 RF); la versión incluye la capacitación de los asesores financieros (EDT 6.2). |
 | **H6 — Entrega final y transferencia** | 13-07-2027 (S26) | Acta de aceptación final con SUS, informe de segunda auditoría (`ACT-21`), manuales entregados y acta de transferencia firmada. |
 
-El presupuesto valora las horas de cada rol con base en la *Guía Salarial Tecnología Colombia 2025* (Michael Page) más el `51,85 %` de factor prestacional (ej. Desarrollador Back-End a `COP 113.889/hora`), alcanzando un costo acumulado de las actividades de **COP 826,8 millones** en la semana 26 (con un hito de ejecución del `39 %`, equivalente a **COP 323,8 millones**, al cerrar `v1` en la semana 9). La Curva S diferencia las estimaciones de costo de actividades (COP 826,8 millones), la línea base de costos con la reserva de contingencia de COP 130,6 millones (COP 957,4 millones) y el presupuesto total con la reserva de gestión (**COP 1.053,2 millones**). Sumando la utilidad del 10 %, el precio del contrato es de **COP 1.158,5 millones** ([08b](08b-Contrato)). No existe plan de compras ni adquisiciones (`5.5.3`) por parte de la consultora, dado que RenewPower asume los costos de nube, pasarela, APIs externas y auditorías bajo los siguientes compromisos temporales:
+El presupuesto valora las horas de cada rol con base en la *Guía Salarial Tecnología Colombia 2025* (Michael Page) más el `51,85 %` de factor prestacional (ej. Desarrollador Back-End a `COP 113.889/hora`), alcanzando un costo acumulado de las actividades de **COP 826,8 millones** en la semana 26 (con un hito de ejecución del `39 %`, equivalente a **COP 323,8 millones**, al cerrar `v1` en la semana 9). La Curva S diferencia las estimaciones de costo de actividades (COP 826,8 millones), la línea base de costos con la reserva de contingencia de COP 130,6 millones (COP 957,4 millones) y el presupuesto total con la reserva de gestión (**COP 1.053,2 millones**). Sumando la utilidad del 10 %, el precio del contrato es de **COP 1.158,5 millones** ([08b](08b-Contrato)). El contrato es de precio fijo por hitos, sin ajuste por IPC (08b, Art. 5 y 7). No existe plan de adquisición de recursos ni de compras (`5.5.1.3` y `5.5.2.5`) por parte de la consultora, dado que RenewPower asume los costos de nube, pasarela, APIs externas y auditorías bajo los siguientes compromisos temporales:
 
 #### Tabla 2: Compromisos y dependencias externas a cargo de RenewPower
 
@@ -162,9 +164,9 @@ El **control de cambios de alcance, requisitos, cronograma y presupuesto** opera
 
 **Indicadores de proceso.** El control se apoya en tres KPI por cada proceso crítico de [07a](07a-Aplicacion-Normativa), cada uno con meta y umbral de alerta: Integración (6.4.8, [E2-03b](E2-03b-KPI-Integracion)): pruebas E2E aprobadas en la primera ejecución, defectos de interfaz escapados y desviación del punto de control; Definición de la arquitectura (6.4.4, [E2-03c](E2-03c-KPI-Arquitectura)): RNF impulsores con decisión registrada, retrabajo arquitectónico y desviación de `ACT-02`; Evaluación y control (6.3.2, [E2-03d](E2-03d-KPI-Evaluacion-Control)): SPI y CPI sobre la Curva S de 06b y tiempo de cierre de las acciones correctivas. Se revisan en la reunión semanal de desempeño; toda desviación que cruce un umbral se registra como issue `accion-correctiva`.
 
-**Mejora formal (PDCA).** Si un KPI permanece en alerta después de la acción correctiva, o la retrospectiva del incremento lo decide, se abre un ciclo PDCA documentado en la wiki. El primer ciclo ([E2-04a](E2-04a-Ciclo-PDCA)), sobre Integración, se estandarizó en 07d y en este plan.
+**Mejora formal (PDCA).** Si un KPI permanece en alerta después de la acción correctiva, o la retrospectiva del incremento lo decide, se abre un ciclo PDCA documentado en la wiki. El primer ciclo ([E2-04a](E2-04a-Ciclo-PDCA)), sobre Integración, se estandarizó en 07d y en este plan: desde la v2.1, la revisión semanal incluye los *changelog* de los proveedores de cada interfaz (RI-01 a RI-05), cada uno con un responsable del equipo.
 
-La gestión de subcontratistas (`5.6.6`) no aplica por ausencia de subcontratación. El **cierre del proyecto** (`ACT-23`, hito `H6`) formaliza la entrega de manuales de operación, administración y usuario, el cierre de incidencias abiertas, la firma del acta de aceptación final y transferencia a RenewPower, y la documentación de lecciones aprendidas.
+La gestión de subcontratistas (`5.6.6`) no aplica por ausencia de subcontratación. El **cierre del proyecto** (`ACT-23`, hito `H6`) formaliza la entrega de manuales de operación, administración y usuario, el cierre de incidencias abiertas, la firma del acta de aceptación final y transferencia a RenewPower, y la documentación de lecciones aprendidas. Tras H6 hay una garantía correctiva de 3 meses con cargo a la reserva de gestión (08b, Art. 11; [06b](06b-Presupuesto-Curva-S)).
 
 *Detalle: [07a-Aplicacion-Normativa](07a-Aplicacion-Normativa), [07c-Proceso-Arquitectura](07c-Proceso-Arquitectura), [07d-Proceso-Integracion](07d-Proceso-Integracion) y [07e-Proceso-Evaluacion](07e-Proceso-Evaluacion).*
 
@@ -210,7 +212,41 @@ En cumplimiento del rigor normativo exigido para la aplicación de la norma **IS
 | Subcláusula de ISO/IEC/IEEE 16326:2009 | Elemento no cubierto | Justificación en el proyecto RenewPower |
 | :--- | :--- | :--- |
 | **5.4.2 *Process improvement plan*** | Plan de mejora continua de procesos organizacionales | Cubierta a nivel de proyecto desde la v2.0: KPI con meta y umbral por proceso crítico (§6), ciclo PDCA formal ([E2-04a](E2-04a-Ciclo-PDCA)) y prácticas de mejora continua ([E2-05a](E2-05a-Practicas-Mejora-Continua)). Sigue sin cubrirse la mejora a nivel de la organización, porque la consultora es hipotética. |
-| **5.5.1.4 *Training plan*** | Plan formal de capacitación técnica del equipo de desarrollo | Los 8 perfiles asignados cuentan con experiencia verificada (3 a 8 años). La única brecha técnica del dominio (integración con APIs de inversores, `RSG-01`) se resuelve mediante prueba de concepto en `ACT-02`. La capacitación prevista en la EDT es para usuarios/administradores de RenewPower. |
-| **5.5.3 *Project acquisition and supply plans*** | Plan de compras y adquisición de servicios/infraestructura | La consultora no adquiere servicios externos: RenewPower contrata directamente la nube, la pasarela de pagos, irradiancia, notificaciones y auditorías de seguridad (coherente con la exclusión del proceso `6.1.1` en `03a`). |
+| **5.5.1.4 *Project staff training plan*** | Plan formal de capacitación técnica del equipo de desarrollo | Los 8 perfiles asignados cuentan con experiencia verificada (3 a 8 años). La única brecha técnica del dominio (integración con APIs de inversores, `RSG-01`) se resuelve mediante prueba de concepto en `ACT-02`. La capacitación prevista en la EDT es para usuarios/administradores de RenewPower. |
+| **5.5.1.3 *Resource acquisition plan* y 5.5.2.5 *Procurement plan*** | Plan de compras y adquisición de servicios/infraestructura | La consultora no adquiere servicios externos: RenewPower contrata directamente la nube, la pasarela de pagos, irradiancia, notificaciones y auditorías de seguridad (coherente con la exclusión del proceso `6.1.1` en `03a`). |
 | **5.6.6 *Subcontractor management plans*** | Plan de gestión y control de subcontratistas | El proyecto se ejecuta íntegramente con los 8 integrantes de planta de la consultora sin subcontratación de terceros. |
+| **5.8.1 *Project supervision and work environment*** | Descripción del entorno de trabajo del equipo (espacios, herramientas y horarios) | La supervisión se cubre con la reunión semanal sobre GitHub Projects (§6). El entorno de trabajo es el de planta de la consultora y no se detalla en esta propuesta. |
 | **5.9 *Additional plans*** | Planes complementarios o regulatorios especiales adicionales | No existen requisitos regulatorios o de seguridad adicionales que demanden planes independientes fuera de lo cubierto en arquitectura (`07c`), riesgos (`05a`) y auditorías (`H3` y `H6`). |
+
+#### Tabla 4: Correspondencia de la Figura 1 de ISO/IEC/IEEE 16326:2009 con este PMP
+
+La Figura 1 de la norma propone el contenido del PMP. Esta tabla dice dónde se cubre cada subcláusula y cuáles son brechas (Tabla 3).
+
+| Subcláusula de 16326 (cláusula del PMP) | Dónde se cubre | Estado |
+| :--- | :--- | :--- |
+| 5.1.1.1–5.1.1.4 Resumen: propósito, supuestos y restricciones, entregables, resumen de cronograma y presupuesto (1.1.1–1.1.4) | §1 | Cubierta |
+| 5.1.2 Evolución del plan (1.2) | Historial de cambios | Cubierta |
+| 5.2 Referencias (2) | §2 | Cubierta |
+| 5.3 Definiciones (3) | §3 | Cubierta |
+| 5.4.1 Modelo de proceso (4.1) | §4, primer párrafo; [03a](03a-Mapa-Procesos-Caracterizacion) y [04c](04c-Modelo-Ciclo-Vida) | Cubierta |
+| 5.4.2 Plan de mejora de procesos (4.2) | §6 (KPI y PDCA); [E2-04a](E2-04a-Ciclo-PDCA) y [E2-05a](E2-05a-Practicas-Mejora-Continua) | Parcial: solo a nivel de proyecto (Tabla 3) |
+| 5.4.3 Infraestructura (4.3) y 5.4.4 Métodos, herramientas y técnicas (4.4) | §4, segundo párrafo | Cubierta |
+| 5.4.5 Aceptación del producto (4.5) | §4, segundo párrafo; Tabla 1; [08b](08b-Contrato), Art. 10 | Cubierta |
+| 5.4.6.1–5.4.6.3 Organización: interfaces externas, internas y responsabilidades (4.6.1–4.6.3) | §4, tercer párrafo; Tabla 2; página de firmas y §8 | Cubierta |
+| 5.5.1.1 Estimación (5.1.1) y 5.5.1.2 Personal (5.1.2) | §5; [06a](06a-Intro-Estimacion) | Cubierta |
+| 5.5.1.3 Adquisición de recursos (5.1.3) | Tabla 2 (lo provee RenewPower) | Brecha declarada (Tabla 3) |
+| 5.5.1.4 Capacitación del personal (5.1.4) | — | Brecha declarada (Tabla 3) |
+| 5.5.2.1–5.5.2.4 Actividades, cronograma, recursos y presupuesto (5.2.1–5.2.4) | §5, Tabla 1; [06b](06b-Presupuesto-Curva-S) | Cubierta |
+| 5.5.2.5 Compras (5.2.5) | — | Brecha declarada (Tabla 3) |
+| 5.6.1 Gestión de requisitos (6.1) y 5.6.2 Control de cambios de alcance (6.2) | §6, segundo párrafo | Cubierta |
+| 5.6.3 Control del cronograma (6.3) y 5.6.4 Control del presupuesto (6.4) | §6, primer y segundo párrafo; [07e](07e-Proceso-Evaluacion) | Cubierta |
+| 5.6.5 Plan de aseguramiento de la calidad (6.5) | §8, Aseguramiento de la calidad; [E2-01a](E2-01a-Seleccion-Caracteristicas) | Cubierta |
+| 5.6.6 Subcontratistas (6.6) | — | No aplica (Tabla 3) |
+| 5.6.7 Cierre del proyecto (6.7) | §6, último párrafo | Cubierta |
+| 5.7 Entrega del producto (7) | §7 | Cubierta |
+| 5.8.1 Supervisión y entorno de trabajo (8.1) | §6, primer párrafo (reunión semanal sobre GitHub Projects) | Parcial: el entorno de trabajo es una brecha declarada (Tabla 3) |
+| 5.8.2 Decisiones (8.2), 5.8.4 Configuración (8.4) y 5.8.5 Información (8.5) | §8, tercera viñeta | Cubierta |
+| 5.8.3 Riesgos (8.3) | §8, primera viñeta; [05a](05a-Intro-Gestion-Riesgos) | Cubierta |
+| 5.8.6 Aseguramiento de la calidad (8.6) | §8, segunda viñeta | Cubierta |
+| 5.8.7 Medición (8.7), 5.8.8 Revisiones y auditorías (8.8) y 5.8.9 V&V (8.9) | §8, cuarta viñeta | Cubierta |
+| 5.9 Planes adicionales (9) | §9 | No aplica (Tabla 3) |

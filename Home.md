@@ -8,19 +8,19 @@ para navegar entre secciones.
 Cada uno de los cinco integrantes debe liderar y poder defender **un**
 ejercicio completo de *tailoring* (ISO/IEC/IEEE 12207 y CMMI). Los
 ejercicios son: Paso 5, Paso 6 y los tres procesos mínimos del Paso 7.
-Registren aquí el reparto antes de empezar.
+Así quedó el reparto:
 
 | Integrante (usuario de GitHub) | Ejercicio de *tailoring* que lidera |
 |---|---|
 | Juan José (`juanjose8`) | Paso 5 — gestión de riesgos |
 | Nicolás (`Mr-Percival`) | Paso 6 — estimación, cronograma y presupuesto |
-| Estefa (`ebohorquez`) | Paso 7 — proceso 1 (calidad): Definición de la arquitectura (12207 §6.4.4).
-| Angélica (`angosorioga-beep`) | Paso 7 — proceso 2 (riesgo): Integración (12207 §6.4.8), provisional |
+| Estefanya (`ebohorquez`) | Paso 7 — Definición de la arquitectura (12207 §6.4.4) |
+| Angélica (`angosorioga-beep`) | Paso 7 — proceso 2 (riesgo): Integración (12207 §6.4.8) |
 | Jacobo (`Jaurregos`) | Paso 7 — proceso 3: Evaluación y control del proyecto (12207 §6.3.2) |
 
-Además: Estefa sube el Paso 3 al repo oficial, Angélica el Paso 4 y Jacobo lidera el Paso 8 (PMP y contrato).
+Además: Estefanya sube el Paso 3 al repo oficial, Angélica el Paso 4 y Jacobo lidera el Paso 8 (PMP y contrato).
 
-> Reparto acordado en la reunión del 26-10. Los procesos del Paso 7 son provisionales hasta la selección por Pareto de `07a`, que hacen Estefa, Angélica y Jacobo cuando estén los riesgos (Paso 5) y la ruta crítica (Paso 6).
+> Reparto acordado en la reunión del 26-10. Los tres procesos del Paso 7 quedaron confirmados con la selección por Pareto de [07a](07a-Aplicacion-Normativa).
 
 ## Estado de la entrega
 
