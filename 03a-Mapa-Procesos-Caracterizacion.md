@@ -190,7 +190,7 @@ Cada proceso sigue el molde de la plantilla (Tipo, Justificación, Entradas, Act
 
 - **Tipo:** Clave
 - **Justificación de la selección:** cada incremento necesita un diseño concreto de sus módulos antes de construirlos.
-- **Entradas:** arquitectura, RF y RNF del incremento, tablas de estados de `modulos.md`.
+- **Entradas:** arquitectura, RF y RNF del incremento, módulos MOD-00 a MOD-08 y sus estados.
 - **Actividades:** prepararse; establecer el diseño de cada elemento (modelo de datos NoSQL de usuarios, órdenes, lecturas y alertas; contratos de la API; pantallas accesibles según WCAG 2.1 AA); evaluar alternativas para obtener cada elemento (construir o usar un servicio externo, por ejemplo correo transaccional o cálculo de irradiancia); gestionar el diseño.
 - **Salidas:** modelo de datos, especificación de la API, prototipos de pantallas, máquinas de estados de las órdenes.
 - **Recursos:** herramienta de prototipado, especificación OpenAPI.

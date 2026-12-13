@@ -30,16 +30,16 @@ Además: Estefa sube el Paso 3 al repo oficial, Angélica el Paso 4 y Jacobo lid
 | 2 | Actores, necesidades, requisitos de interfaz | [[02b-Actores]], [[02c-Necesidades-Negocio]], [[02d-Necesidades-Interesados]], [[02e-Requisitos-Interfaz]] | ✅ publicada |
 | 2 | Módulos y requisitos funcionales/no funcionales | Pestaña Issues + vista "Registro de Requisitos" del Project | ✅ publicada |
 | 3 | Caracterización del mapa de procesos | [[03a-Mapa-Procesos-Caracterizacion]] | ✅ Publicada en la wiki |
-| 3 | Mapa de procesos (clave) | `docs/mapa-procesos.md` (generado por Actions) | ✅ El workflow corrió en verde y docs/mapa-procesos.md existe |
+| 3 | Mapa de procesos (clave) | `docs/mapa-procesos.md` | 🟡 El archivo existe; no hay ejecuciones del workflow registradas en Actions |
 | 4 | Declaración de alcance, EDT y entregables | [[04b-Declaracion-Alcance]] | ✅ publicada |
 | 4 | Modelo de ciclo de vida | [[04c-Modelo-Ciclo-Vida]] | ✅ publicada |
 | 5 | Introducción y tailoring de gestión de riesgos | [[05a-Intro-Gestion-Riesgos]] | ✅ publicada en la wiki oficial |
 | 5 | Registro de riesgos | Pestaña Issues + vista "Registro de Riesgos" del Project | ✅ 12 issues creados |
-| 6 | Introducción, tailoring y estimación (FPA + Planning Poker) | [[06a-Intro-Estimacion]] | 🟡 falta registrar la sesión de Planning Poker |
+| 6 | Introducción, tailoring y estimación (FPA + Planning Poker) | [[06a-Intro-Estimacion]] | ✅ Sesión del 12-12-2026 y resultados registrados |
 | 6 | Cronograma (hitos, PERT, ruta crítica) | Milestones + Issues + vista "Roadmap" del Project | ✅ publicada |
 | 6 | Presupuesto y curva S | [[06b-Presupuesto-Curva-S]] | ✅ publicada |
 | 7 | Aplicación normativa: selección | [[07a-Aplicacion-Normativa]] | ✅ publicada |
-| 7 | Caracterización de cada proceso | [[07c-Proceso-Arquitectura]], [[07d-Proceso-Integracion]], [[07e-Proceso-Evaluacion]] | ✅ publicada |
+| 7 | Caracterización de cada proceso | [[07c-Proceso-Arquitectura]], [[07d-Proceso-Integracion]], [[07e-Proceso-Evaluacion]], [[07f-Proceso-Validacion]] | 🟡 07f en borrador; falta completar las citas textuales exigidas por el molde |
 | 8 | PMP | [[08a-PMP]] | ✅ publicada |
 | 8 | Contrato | [[08b-Contrato]] | ✅ publicada |
 

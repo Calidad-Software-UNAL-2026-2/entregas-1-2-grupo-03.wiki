@@ -27,6 +27,8 @@ En este proyecto, "incremento mayor" (RNF-07) e "iteración mayor" (RNF-04) sign
 5. **6.4.10:** solo lo aceptado se libera a producción.
 6. **6.4.12 y 6.4.13:** desde esa liberación, la consultora opera la parte técnica y corrige los errores en producción con los plazos de RNF-09, sin esperar al incremento siguiente. Esto sigue hasta el cierre del proyecto.
 
+El orden de procesos en `docs/mapa-procesos.md` organiza su descripción y generación, no representa dependencias temporales. Operación y mantenimiento empiezan con la liberación de v1 y continúan en paralelo con los incrementos siguientes hasta el cierre.
+
 La validación va antes de la transición para que el cliente acepte cada entrega antes de que llegue a sus usuarios. Así el acta del contrato (Paso 8) tiene un momento claro. La satisfacción de los usuarios reales (RF-36) se mide después, en operación. Lo que dejan la validación, la operación y el mantenimiento es la entrada de 6.4.2 del incremento siguiente. Esa retroalimentación es lo que hace que el modelo sea incremental y no una cascada repetida.
 
 | Incremento | Semanas (indicativas) | Módulos y RF | Por qué en ese orden |

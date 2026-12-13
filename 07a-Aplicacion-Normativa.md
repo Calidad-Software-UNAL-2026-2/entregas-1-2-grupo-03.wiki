@@ -112,14 +112,17 @@ Una fila por actividad crítica (holgura 0). **Regla de conteo:** en la primera 
 
 Validación (`6.4.11`), Integración (`6.4.8`) y Aseguramiento de la calidad (`6.3.8`) concentran 7 de las 11 actividades con holgura cero (63,7 % del conteo de ruta crítica). De forma transversal, Evaluación y control del proyecto (`6.3.2`) controla el cumplimiento de hitos y desvíos en toda la cadena crítica.
 
-## 2. Selección consolidada (mínimo 3, principio de Pareto)
+## 2. Selección consolidada (priorización por frecuencia y control transversal)
 
-A partir de las tres tablas anteriores, seleccione un mínimo de tres (3) procesos que podrían representar la causa raíz de un posible fallo de calidad, cronograma o riesgo.
+A partir de las tres tablas anteriores, se priorizan los procesos con mayor frecuencia de causas identificadas. Se conservan los tres primeros y se incluye Evaluación y control por su función transversal sobre los hitos, aunque su frecuencia directa sea menor. Este criterio no equivale a un Pareto acumulado del 80 %.
 
 | Proceso | Relacionado con (calidad / riesgos / ruta crítica) | Justificación de la selección |
 |---|---|---|
-| [Integración (6.4.8)](07d-Proceso-Integracion) | Riesgos, calidad y ruta crítica | En la tabla 1.2, 6.4.8 es el proceso donde nace la causa de 4 de los 12 riesgos de la línea base (RSG-01, RSG-03, RSG-05 y RSG-10), un 33 %, y es el primero del conteo de riesgos. También origina 2 RNF en la tabla 1.1 (RNF-02 y RNF-10) y 2 actividades críticas en la tabla 1.3 (ACT-09 y ACT-15), así que aparece en las tres dimensiones y es el primero del conteo conjunto, con 8 de 35 marcas (23 %). Esos fallos aparecen al unir la plataforma con servicios que la consultora no controla (RI-01 a RI-04); los cuatro riesgos suman el 46 % del VME e incluyen los dos únicos riesgos Críticos. |
-| [Definición de la arquitectura (6.4.4)](07c-Proceso-Arquitectura) | Calidad y riesgos | En la tabla 1.1, 6.4.4 es el proceso donde nace la causa de 4 de los 12 RNF (RNF-01, RNF-05, RNF-11 y RNF-12), un 33 %, y es el primero del conteo de calidad. En la tabla 1.2 también origina RSG-07 (protección de datos, Alto). El rendimiento, la escalabilidad y la privacidad se deciden antes de construir y se corrigen caro después. |
-| [Evaluación y control del proyecto (6.3.2)](07e-Proceso-Evaluacion) | Ruta crítica | En la tabla 1.3, 6.3.2 es causa directa de cierre en `ACT-23` (1 de 11 actividades críticas, 9,1 %) y actúa como control transversal en los 6 hitos (`H1` a `H6`). Al tener cuatro incrementos encadenados (`v1` a `v4`) en 26 semanas y 11 actividades con holgura cero, detectar tarde o no corregir un desvío en un incremento arrastra el retraso hasta el cierre y compromete la entrega final. |
+| [Integración (6.4.8)](07d-Proceso-Integracion) | Riesgos, calidad y ruta crítica | En las tres dimensiones suma 8 de 35 marcas (22,9 %): 2 RNF, 4 riesgos y 2 actividades críticas. Es la mayor frecuencia consolidada. Los cuatro riesgos (RSG-01, RSG-03, RSG-05 y RSG-10) suman el 46 % del VME e incluyen los dos únicos riesgos críticos. |
+| [Definición de la arquitectura (6.4.4)](07c-Proceso-Arquitectura) | Calidad y riesgos | Suma 6 de 35 marcas (17,1 %): 4 RNF, 1 riesgo y 1 actividad crítica. Es el proceso con mayor frecuencia en calidad y origina RSG-07, asociado a la protección de datos. |
+| [Validación (6.4.11)](07f-Proceso-Validacion) | Riesgos y ruta crítica | Suma 5 de 35 marcas (14,3 %): RSG-02 y RSG-08, además de ACT-08, ACT-17 y ACT-19. Es el tercer proceso por frecuencia y constituye la compuerta de aceptación previa a cada liberación. |
+| [Evaluación y control del proyecto (6.3.2)](07e-Proceso-Evaluacion) | Ruta crítica; control transversal | Tiene 1 de 35 marcas directas (2,9 %), por ACT-23. Se conserva por su función transversal: monitorea hitos y desviaciones del cronograma completo, no por ocupar uno de los primeros lugares de frecuencia. |
 
-> Por cada proceso de esta tabla, cree una página de caracterización a partir del molde [[07b-Molde-Caracterizacion-Proceso]] — cree una página nueva (Wiki → New Page) con el nombre `07c-Proceso-<Nombre>` (luego `07d-Proceso-<Nombre>`, y así sucesivamente) y copie en ella el contenido del molde y enlácela desde esta tabla y desde `_Sidebar.md`.
+Los cuatro procesos suman 20 de 35 marcas (57,1 %). Se reporta el valor observado y no se presenta como un Pareto acumulado del 80 %. La suma cuenta las apariciones en las tres dimensiones: no representa 35 elementos únicos.
+
+> Cada proceso de esta tabla tiene una página de caracterización basada en [[07b-Molde-Caracterizacion-Proceso]], enlazada aquí y en `_Sidebar.md`.
