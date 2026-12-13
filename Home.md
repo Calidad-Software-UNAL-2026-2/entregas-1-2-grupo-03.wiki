@@ -59,13 +59,13 @@ La Entrega 2 se trabaja en este mismo repositorio, en esta wiki y en el mismo Pr
 
 | Paso | Contenido | Dónde vive | Estado |
 |---|---|---|---|
-| 1 | Selección de características de producto | [[E2-01a-Seleccion-Caracteristicas]] | ⬜ |
-| 1 | Características y medidas de producto | Issues `[CAR-XX]` y `[MED-XX]` + vista "Plan de Medición" del Project | ⬜ |
-| 2 | Escenarios, selección de características y medidas de calidad en uso | [[E2-02a-Calidad-En-Uso]] | ⬜ |
-| 3 | KPI de cada proceso crítico | Páginas `E2-03b-KPI-<Proceso>`, ... (molde: [[E2-03a-Molde-KPI-Proceso]]) | ⬜ |
-| 4 | Un ciclo PDCA | [[E2-04a-Ciclo-PDCA]] | ⬜ |
-| 5 | Prácticas de mejora continua | [[E2-05a-Practicas-Mejora-Continua]] | ⬜ |
-| 6 | PMP actualizado con historial de revisiones | [[08a-PMP]] (la misma página de la Entrega 1) | ⬜ |
+| 1 | Selección de características de producto | [[E2-01a-Seleccion-Caracteristicas]] | ✅ publicada |
+| 1 | Características y medidas de producto | Issues `[CAR-XX]` y `[MED-XX]` + vista "Plan de Medición" del Project | ✅ 6 CAR y 14 MED |
+| 2 | Escenarios, selección de características y medidas de calidad en uso | [[E2-02a-Calidad-En-Uso]] | ✅ publicada |
+| 3 | KPI de cada proceso crítico | [[E2-03b-KPI-Integracion]], [[E2-03c-KPI-Arquitectura]], [[E2-03d-KPI-Evaluacion-Control]] (molde: [[E2-03a-Molde-KPI-Proceso]]) | ✅ publicada |
+| 4 | Un ciclo PDCA | [[E2-04a-Ciclo-PDCA]] | ✅ publicada |
+| 5 | Prácticas de mejora continua | [[E2-05a-Practicas-Mejora-Continua]] | ✅ publicada |
+| 6 | PMP actualizado con historial de revisiones | [[08a-PMP]] (la misma página de la Entrega 1) | ✅ v2.0 |
 
 **Paso 6 — historial de revisiones.** Al inicio de [[08a-PMP]] agreguen una tabla como esta, en lenguaje natural. La versión de la Entrega 1 es la primera:
 
