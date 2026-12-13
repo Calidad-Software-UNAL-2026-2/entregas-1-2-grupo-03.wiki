@@ -23,7 +23,6 @@
   - [[07c-Proceso-Arquitectura]]
   - [[07d-Proceso-Integracion]]
   - [[07e-Proceso-Evaluacion]]
-  - [[07f-Proceso-Validacion]]
 - Paso 8:
   - [[08a-PMP]]
   - [[08b-Contrato]]

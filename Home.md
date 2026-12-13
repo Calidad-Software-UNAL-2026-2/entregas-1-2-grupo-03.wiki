@@ -39,7 +39,7 @@ Además: Estefa sube el Paso 3 al repo oficial, Angélica el Paso 4 y Jacobo lid
 | 6 | Cronograma (hitos, PERT, ruta crítica) | Milestones + Issues + vista "Roadmap" del Project | ✅ publicada |
 | 6 | Presupuesto y curva S | [[06b-Presupuesto-Curva-S]] | ✅ publicada |
 | 7 | Aplicación normativa: selección | [[07a-Aplicacion-Normativa]] | ✅ publicada |
-| 7 | Caracterización de cada proceso | [[07c-Proceso-Arquitectura]], [[07d-Proceso-Integracion]], [[07e-Proceso-Evaluacion]], [[07f-Proceso-Validacion]] | 🟡 07f en borrador; falta completar las citas textuales exigidas por el molde |
+| 7 | Caracterización de cada proceso | [[07c-Proceso-Arquitectura]], [[07d-Proceso-Integracion]], [[07e-Proceso-Evaluacion]] | ✅ publicada |
 | 8 | PMP | [[08a-PMP]] | ✅ publicada |
 | 8 | Contrato | [[08b-Contrato]] | ✅ publicada |
 
