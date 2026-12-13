@@ -10,14 +10,14 @@ Seleccione **como mínimo tres (3)** de las ocho características, teniendo en c
 
 | Característica | ¿Se incluye? (Sí / No) | Justificación | Issue `[CAR-XX]` |
 |---|---|---|---|
-| Adecuación funcional | | | |
-| Eficiencia de desempeño | | | |
-| Compatibilidad | | | |
-| Usabilidad | | | |
-| Fiabilidad | | | |
-| Seguridad | | | |
-| Mantenibilidad | | | |
-| Portabilidad | | | |
+| Adecuación funcional | Sí | Ningún RNF la nombra, pero el valor de la plataforma depende de que sus funciones den el resultado correcto: una alerta de bajo rendimiento (RF-03) calculada mal, o un comparador que filtra mal (RF-01), lleva al inversor o al usuario final a decisiones de compra o de mantenimiento equivocadas, y las falsas alertas son el riesgo Crítico RSG-03 (#90). Se registra como **necesidad implícita**: el levantamiento de la Entrega 1 no fijó un requisito de completitud ni de corrección funcional. | CAR-01 |
+| Eficiencia de desempeño | Sí | Es la característica con más RNF: #43 (acciones críticas en < 2 s), #44 (datos con ≤ 15 min de antigüedad), #47 (100 usuarios concurrentes) y #52 (alerta en ≤ 15 min). El "tiempo real" del modelo verbal (§3) es el núcleo del seguimiento de las instalaciones. | [CAR-02 #114](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-03/issues/114) |
+| Compatibilidad | No | La interoperabilidad con la pasarela de pagos, los inversores y medidores, el servicio de notificaciones, la irradiancia y las entidades financieras ya está acotada como requisitos de interfaz (RI-01 a RI-05, [02e-Requisitos-Interfaz](02e-Requisitos-Interfaz)) y se controla en el proceso de Integración ([07d-Proceso-Integracion](07d-Proceso-Integracion)), que se mide con KPI de proceso en el Paso 3. Ningún RNF la pide y la plataforma no comparte entorno con otros productos (coexistencia). | — |
+| Usabilidad | Sí | #46 (WCAG 2.1 AA) y el modelo verbal §5: "cualquier persona, independientemente de su nivel técnico". Además, los formularios de pago y de perfil energético necesitan protección contra errores de usuario (necesidad implícita). El SUS de #49 se trata como Satisfacción en el Paso 2, porque mide el efecto en el usuario y no una propiedad del producto. | [CAR-03 #101](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-03/issues/101) |
+| Fiabilidad | Sí | #45 (99,5 % de disponibilidad mensual) y #50 (menos del 1 % de fallas reportadas al mes, modelo verbal §6). Sin datos disponibles, el seguimiento y las alertas pierden su sentido. | [CAR-04 #108](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-03/issues/108) |
+| Seguridad | Sí | #48 (TLS ≥ 1.2 y auditorías), #53 (datos de pago) y #54 (datos personales bajo la Ley 1581 de 2012). Es la característica con mayor impacto legal y de confianza (RSG-04 #91, RSG-07 #94). | [CAR-05 #104](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-03/issues/104) |
+| Mantenibilidad | Sí | El modelo verbal (§6) pide evaluar la mantenibilidad por "la cantidad de bugs reportados y el tiempo promedio de resolución", y #51 (RNF-09) lo concreta en plazos de corrección según la severidad. La ISO/IEC 25023 mide la modificabilidad justamente comparando el tiempo de las modificaciones con un tiempo esperado (MMd-1-G). Para RenewPower importa porque un error que impide pagar o ver el seguimiento cuesta ventas y confianza mientras no se corrige. | [CAR-06 #109](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-03/issues/109) |
+| Portabilidad | No | Es una aplicación web que se usa desde el navegador; no se instala ni se migra entre plataformas dentro del alcance ([04b-Declaracion-Alcance](04b-Declaracion-Alcance)). El uso desde el celular queda cubierto por la accesibilidad y la operabilidad (Usabilidad). | — |
 
 > **Nota sobre los nombres de la Entrega 1:** el formulario de RNF no usaba exactamente los nombres de la norma. Ubique cada RNF en la característica de la ISO/IEC 25010:2011 que corresponda.
 
